@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>도담부동산 | 대전 아파트·분양권 실거래가</title>
+<meta name="description" content="대전 아파트 매매·분양권 실거래가와 도안신도시 개발소식을 한눈에. 도담부동산 · 대표 남미애 · 010-3411-1723">
+<meta name="theme-color" content="#0F2E24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="도담부동산">
+<meta property="og:title" content="도담부동산 | 대전 아파트·분양권 실거래가">
+<meta property="og:description" content="대전 아파트 매매·분양권 실거래가와 도안신도시 개발소식을 한곳에서.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <img class="brand-mark" src="icon.svg" alt="" width="38" height="38">
+      <div class="brand-text">
+        <strong>도담부동산</strong>
+        <span>대전 아파트 · 분양권 실거래가</span>
+      </div>
+    </div>
+    <button class="install-btn" id="installBtn" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>
+      앱 설치
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="hero-eyebrow" id="heroEyebrow">2026년 11월 · 대전광역시</p>
+    <h1>대전 아파트 <em>·</em> 분양권<br>실거래가 한눈에</h1>
+    <p class="hero-desc">국토교통부 공개 실거래가와 도안신도시 개발소식을<br>도담부동산이 매일 정리해 드립니다.</p>
+  </section>
+
+  <section class="stats" id="stats" aria-label="요약">
+    <div class="stat-card">
+      <span class="stat-label">총 거래건수</span>
+      <strong class="stat-value" id="statCount">–</strong>
+      <span class="stat-sub" id="statCountSub">해제 제외</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">최고가 거래</span>
+      <strong class="stat-value" id="statMax">–</strong>
+      <span class="stat-sub" id="statMaxSub">–</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">최근 거래일</span>
+      <strong class="stat-value" id="statRecent">–</strong>
+      <span class="stat-sub" id="statRecentSub">–</span>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="자료 구분">
+    <button class="tab is-active" role="tab" aria-selected="true" data-tab="apt" id="tabApt">아파트 매매</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="presale" id="tabPresale">분양권</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="news" id="tabNews">개발소식</button>
+  </nav>
+
+  <section class="controls" id="controls">
+    <div class="chips" id="chips" role="group" aria-label="자치구 필터"></div>
+
+    <div class="search-row">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <input id="search" type="search" inputmode="search" autocomplete="off"
+               placeholder="동 이름 또는 단지명 검색 (예: 리버파크)" aria-label="동·단지명 검색">
+        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </label>
+      <div class="select-wrap">
+        <select id="sort" aria-label="정렬 기준">
+          <option value="date">최신 거래일순</option>
+          <option value="high">금액 높은순</option>
+          <option value="low">금액 낮은순</option>
+        </select>
+        <svg class="select-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="list-head">
+    <p id="resultLine" class="result-line">불러오는 중…</p>
+    <p id="filterNote" class="filter-note" hidden></p>
+  </div>
+
+  <section id="list" class="list" aria-live="polite"></section>
+
+  <div class="more-wrap">
+    <button id="moreBtn" class="more-btn" type="button" hidden>더 보기 <span id="moreCount"></span></button>
+  </div>
+
+  <section id="empty" class="empty" hidden>
+    <div class="empty-mark">◍</div>
+    <p>조건에 맞는 거래가 없습니다.</p>
+    <button id="resetBtn" class="ghost-btn" type="button">필터 초기화</button>
+  </section>
+
+  <section class="cta">
+    <p class="cta-eyebrow">도담부동산 상담</p>
+    <h2>도안신도시 · 대전 아파트·분양권<br>매물 및 시세 상담</h2>
+    <p class="cta-desc">실거래가로 시세를 확인하시고, 매도·매수·분양권 명의변경까지<br>현장을 아는 도담부동산에 문의하세요.</p>
+    <a class="call-btn" href="tel:01034111723">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5c.6-.6 1.6-.5 2.1.2l1.9 2.7c.4.6.3 1.4-.2 1.9l-1 1c-.2.2-.3.6-.2.9.8 2 2.4 3.6 4.4 4.4.3.1.7 0 .9-.2l1-1c.5-.5 1.3-.6 1.9-.2l2.7 1.9c.7.5.8 1.5.2 2.1l-1.4 1.4c-.9.9-2.2 1.3-3.4 1C10.6 18.4 5.6 13.4 4.4 8.3c-.3-1.2.1-2.5 1-3.4z"/></svg>
+      전화 상담
+      <span class="call-num">010-3411-1723</span>
+    </a>
+    <p class="cta-org">도담부동산 · 대표 남미애 · 010-3411-1723</p>
+  </section>
+
+  <footer class="foot">
+    <p class="foot-notice" id="notice">–</p>
+    <p class="foot-updated">자료 갱신 <span id="updated">–</span> · 출처 국토교통부 실거래가 공개시스템</p>
+    <p class="foot-brand">ⓒ 도담부동산 · 대전 도안신도시</p>
+  </footer>
+
+</main>
+
+<div class="sheet-backdrop" id="installSheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-grab"></div>
+    <h3 id="sheetTitle">홈 화면에 추가하고 앱처럼 쓰기</h3>
+    <div id="sheetBody"></div>
+    <button class="ghost-btn wide" id="sheetClose" type="button">닫기</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
