@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<title>도담부동산 | 계약진행현황</title>
+<meta name="description" content="도담부동산 계약 진행 현황 안내">
+<meta name="theme-color" content="#133A2A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="도담 진행현황">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<link rel="stylesheet" href="status.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <img class="brand-mark" src="../icon.svg" alt="" width="36" height="36">
+      <div class="brand-text">
+        <strong>도담부동산</strong>
+        <span id="brandSub">계약진행현황</span>
+      </div>
+    </div>
+    <span class="mode-pill" id="modePill" hidden>고객 전용</span>
+  </div>
+</header>
+
+<main class="wrap" id="app" aria-live="polite">
+  <section class="loading" id="loading">
+    <div class="loading-ring" aria-hidden="true"></div>
+    <p>불러오는 중…</p>
+  </section>
+</main>
+
+<footer class="foot" id="foot" hidden>
+  <p class="foot-line">도담부동산 · 대표 남미애 · 대전 도안신도시</p>
+  <p class="foot-line dim" id="footUpdated">–</p>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="status.js"></script>
+</body>
+</html>
