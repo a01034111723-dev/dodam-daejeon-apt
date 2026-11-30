@@ -8,7 +8,7 @@
       "type": "분양권 전매",
       "property": "힐스테이트 도안리버파크 2단지 84A",
       "stepNo": 2,
-      "stepTitle": "중도금 대출 승계 · 서류 준비",
+      "stepTitle": "명의변경 서류 준비",
       "total": 4,
       "due": "2026-12-06",
       "file": "data/hd7k2m9x4p.json"
@@ -20,9 +20,9 @@
       "type": "아파트 매매",
       "property": "도안 아이파크 84㎡",
       "stepNo": 3,
-      "stepTitle": "주택담보대출 실행 준비",
-      "total": 4,
-      "due": "2026-12-04",
+      "stepTitle": "잔금 및 소유권 이전등기",
+      "total": 3,
+      "due": "2026-12-18",
       "file": "data/ip3r8v6t2w.json"
     }
   ]
