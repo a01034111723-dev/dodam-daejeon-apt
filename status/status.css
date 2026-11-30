@@ -199,8 +199,8 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 }
 .chk-box svg{width:13px;height:13px;stroke-width:2.6;color:#FFF;opacity:0;transition:opacity .12s ease}
 .chk-body{min-width:0}
-.chk-label{font-size:13.5px;font-weight:700;letter-spacing:-.025em;color:var(--charcoal);line-height:1.45;word-break:keep-all}
-.chk-note{margin:3px 0 0;font-size:11px;line-height:1.6;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
+.chk-label{display:block;font-size:13.5px;font-weight:700;letter-spacing:-.025em;color:var(--charcoal);line-height:1.45;word-break:keep-all}
+.chk-note{display:block;margin:3px 0 0;font-size:11px;line-height:1.6;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
 .chk-item.checked .chk-box{background:var(--emerald);border-color:var(--emerald)}
 .chk-item.checked .chk-box svg{opacity:1}
 .chk-item.checked .chk-label{color:#8B948E;text-decoration:line-through;text-decoration-color:rgba(30,122,90,.45);text-decoration-thickness:1.5px}
