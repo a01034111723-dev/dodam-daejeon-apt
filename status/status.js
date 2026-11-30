@@ -209,7 +209,7 @@
         '<div class="prop-top">' +
           '<div>' +
             '<h2 class="prop-name">' + esc(d.property) + '</h2>' +
-            '<p class="prop-loc">' + [d.loc, d.unit].filter(Boolean).map(function (x) { return '<span class="nw">' + esc(x) + '</span>'; }).join(' <span class="sep">·</span> ') + '</p>' +
+            '<p class="prop-loc">' + (d.loc ? '<span class="nw">' + esc(d.loc) + '</span>' : '') + (d.unit ? '<span class="nw ' + (d.loc ? 'loc-sub' : '') + '">' + esc(d.unit) + '</span>' : '') + '</p>' +
           '</div>' +
           '<span class="prop-tag">' + esc([d.type, d.trade].filter(Boolean).join(' ')) + '</span>' +
         '</div>' +

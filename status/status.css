@@ -111,7 +111,8 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 }
 .prop-loc{margin:6px 0 0;font-size:11.5px;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
 .prop-loc .nw{white-space:nowrap}
-.prop-loc .sep{color:#C3CAC4;margin:0 1px}
+.prop-loc .loc-sub{display:block;margin-top:2px;color:#8A958E}
+
 .prop-grid{
   display:grid;grid-template-columns:1fr 1fr;gap:1px;
   margin-top:13px;background:var(--line-soft);border:1px solid var(--line-soft);
