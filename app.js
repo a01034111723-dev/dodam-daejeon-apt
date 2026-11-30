@@ -26,6 +26,7 @@ const el = {
   statCount: $('statCount'), statCountSub: $('statCountSub'),
   statMax: $('statMax'), statMaxSub: $('statMaxSub'),
   statRecent: $('statRecent'), statRecentSub: $('statRecentSub'),
+  statLabel1: $('statLabel1'), statLabel2: $('statLabel2'), statLabel3: $('statLabel3'),
 };
 
 /* ---------- helpers ---------- */
@@ -165,6 +166,9 @@ function renderSummary() {
   const isNews = state.tab === 'news';
 
   if (isNews) {
+    el.statLabel1.textContent = '총 소식';
+    el.statLabel2.textContent = '다음 일정';
+    el.statLabel3.textContent = '최근 소식일';
     const news = state.data.news || [];
     const total = news.length;
     const latest = news.reduce((m, n) => (n.date > m ? n.date : m), '');
@@ -190,6 +194,9 @@ function renderSummary() {
   }
 
   const list = filtered();
+  el.statLabel1.textContent = state.tab === 'presale' ? '총 분양권 거래' : '총 거래건수';
+  el.statLabel2.textContent = '최고가 거래';
+  el.statLabel3.textContent = '최근 거래일';
   const live = list.filter((r) => !r.canceled);
   const canceled = list.length - live.length;
 
