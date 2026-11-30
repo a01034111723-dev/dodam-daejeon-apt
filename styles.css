@@ -154,6 +154,7 @@ em{font-style:normal;color:var(--emerald)}
 }
 .search input::placeholder{color:#9AA49D;letter-spacing:-.02em}
 .search input::-webkit-search-cancel-button{display:none}
+.search-clear[hidden]{display:none}
 .search-clear{
   border:0;background:#EFECE3;border-radius:50%;width:19px;height:19px;flex:none;
   display:grid;place-items:center;color:#5F6A63;cursor:pointer;padding:0;
