@@ -209,9 +209,9 @@
         '<div class="prop-top">' +
           '<div>' +
             '<h2 class="prop-name">' + esc(d.property) + '</h2>' +
-            '<p class="prop-loc">' + esc([d.loc, d.unit].filter(Boolean).join(' · ')) + '</p>' +
+            '<p class="prop-loc">' + [d.loc, d.unit].filter(Boolean).map(function (x) { return '<span class="nw">' + esc(x) + '</span>'; }).join(' <span class="sep">·</span> ') + '</p>' +
           '</div>' +
-          '<span class="prop-tag">' + esc(d.type || '') + ' ' + esc(d.trade || '') + '</span>' +
+          '<span class="prop-tag">' + esc([d.type, d.trade].filter(Boolean).join(' ')) + '</span>' +
         '</div>' +
         '<dl class="prop-grid">' + priceCells + '</dl>' +
       '</section>' +
