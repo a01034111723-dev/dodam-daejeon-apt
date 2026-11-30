@@ -123,6 +123,7 @@ em{font-style:normal;color:var(--emerald)}
 
 /* ---------- filters ---------- */
 .controls{display:flex;flex-direction:column;gap:10px}
+.controls[hidden],.select-wrap[hidden],.list-head[hidden]{display:none!important}
 .chips{
   display:flex;gap:7px;overflow-x:auto;padding:2px 2px 4px;
   scrollbar-width:none;-ms-overflow-style:none;
