@@ -106,7 +106,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .prop-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .prop-name{margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.04em;color:var(--charcoal);line-height:1.36;word-break:keep-all}
 .prop-tag{
-  flex:none;font-size:10.5px;font-weight:750;letter-spacing:-.01em;
+  flex:none;white-space:nowrap;font-size:10.5px;font-weight:750;letter-spacing:-.01em;
   color:var(--emerald-dark);background:var(--mint);border-radius:7px;padding:4px 8px;margin-top:1px;
 }
 .prop-loc{margin:6px 0 0;font-size:11.5px;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
