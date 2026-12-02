@@ -152,6 +152,12 @@
           (c.note ? '<span class="chk-note">' + esc(c.note) + '</span>' : '') + '</span></li>';
     }).join('');
 
+    var moneyIntro = type === 'lease'
+      ? '보증금과 월세, 중개보수가 언제 나가는지 순서대로 정리했습니다. 금액은 예시가 아니라 구조로 이해하시면 됩니다.'
+      : (type === 'presale'
+        ? '프리미엄과 잔금, 명의변경 비용이 언제 나가는지 순서대로 정리했습니다. 금액은 예시가 아니라 구조로 이해하시면 됩니다.'
+        : '계약금·중도금·잔금이 언제 나가는지 순서대로 정리했습니다. 금액은 예시가 아니라 구조로 이해하시면 됩니다.');
+
     var moneyHtml = g.money.map(function (m) {
       return '<div class="money-stage">' +
         '<div class="money-when"><span class="ms-when">' + esc(m.when) + '</span><span class="ms-stage">' + esc(m.stage) + '</span></div>' +
@@ -208,7 +214,7 @@
 
       '<section class="sec" id="g-money">' +
         secHead('04', '돈·세금·정산 한눈에 보기', '언제, 누구에게, 왜 나가는 돈일까요?') +
-        '<p class="sec-intro">계약금·중도금·잔금이 언제 나가는지 순서대로 정리했습니다. 금액은 예시가 아니라 구조로 이해하시면 됩니다.</p>' +
+        '<p class="sec-intro">' + moneyIntro + '</p>' +
         '<div class="money-flow">' + moneyHtml + '</div>' +
         '<div class="note-box">' + D.ico.info + '<p>' + esc(g.moneyNote) + '</p></div>' +
         (g.calc ? calcHtml() : '<p class="calc-hint-link">분양권 전매를 앞두고 있다면 <a href="?type=presale">명의변경 필요금액 계산기</a>를 함께 보세요.</p>') +
