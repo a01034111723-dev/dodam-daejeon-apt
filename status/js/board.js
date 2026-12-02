@@ -135,8 +135,9 @@
     var view = opts.view === 'guide' ? 'guide' : 'board';
 
     root.innerHTML =
-      '<section class="hero cust-hero">' +
+      '<section class="hero cust-hero' + (view === 'guide' ? ' compact' : '') + '">' +
         '<p class="eyebrow">계약 진행 현황 · ' + D.todayLabel() + ' 기준</p>' +
+        '<p class="cust-line">' + esc(d.customer) + ' 님 · ' + D.todayLabel() + ' 기준</p>' +
         '<h1><span class="name">' + esc(d.customer) + '</span> 님의<br>계약 진행 상황</h1>' +
         '<p class="hero-sub">' + esc(d.greeting || '도담부동산이 진행 상황을 정리해 두었습니다. 궁금한 점은 언제든 연락 주세요.') + '</p>' +
       '</section>' +
@@ -172,6 +173,8 @@
       });
       paneBoard.hidden = v !== 'board';
       paneGuide.hidden = v !== 'guide';
+      var hero = root.querySelector('.cust-hero');
+      if (hero) hero.classList.toggle('compact', v === 'guide');
       if (v === 'guide' && !guideReady) paintGuide();
       if (v === 'guide') {
         D.setTopbar('계약 안심 가이드', '고객 전용', '');
