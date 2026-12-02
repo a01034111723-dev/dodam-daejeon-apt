@@ -137,7 +137,7 @@
 
     D.foot.innerHTML = D.footerHtml('도담부동산 내부 관리용 · 검색에 노출되지 않습니다.');
     D.foot.hidden = false;
-    D.setTopbar('관리 모드', '관리 모드', 'demo');
+    D.setTopbar('계약 안내·현황 관리', '관리 모드', 'demo');
 
     /* 고객 목록 */
     var listEl = root.querySelector('#clientList');
