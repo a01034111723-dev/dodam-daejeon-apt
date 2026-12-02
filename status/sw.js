@@ -1,9 +1,20 @@
-/* 도담부동산 계약진행현황판 전용 서비스 워커
-   범위: /status/ 한정. 루트 실거래가 앱의 서비스 워커는 캐시 우선이라
-   진행현황 HTML 이 예전 화면으로 남을 수 있어, 현황판은 네트워크 우선으로 둔다. */
-const VERSION = 'dodam-v1-status';           // 루트 SW 정리 대상이 되지 않도록 접두사 유지
+/* 도담부동산 계약 안내 · 현황판 전용 서비스 워커
+   범위: /status/ 한정. 현황·고객 데이터는 항상 최신이어야 하므로 네트워크 우선. */
+const VERSION = 'dodam-v2-status';
 const SHELL = VERSION + '-shell';
-const SHELL_FILES = ['./', 'index.html', 'status.css', 'status.js', '../icon.svg'];
+const SHELL_FILES = [
+  './',
+  'index.html',
+  'guide.css?v=1',
+  'status.css?v=5',
+  'js/core.js?v=1',
+  'js/guide-data.js?v=1',
+  'js/guide.js?v=1',
+  'js/board.js?v=1',
+  'js/admin.js?v=1',
+  'js/app.js?v=1',
+  '../icon.svg'
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -19,7 +30,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((k) => k.startsWith(VERSION) && k !== SHELL).map((k) => caches.delete(k))
+        keys.filter((k) => k.startsWith('dodam-v') && k.indexOf('-status') > 0 && k !== SHELL).map((k) => caches.delete(k))
       ))
       .then(() => self.clients.claim())
   );
