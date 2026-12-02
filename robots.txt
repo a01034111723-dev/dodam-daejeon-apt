@@ -1,0 +1,65 @@
+# 도담부동산 · 대전 아파트·분양권 실거래가
+# https://a01034111723-dev.github.io/dodam-daejeon-apt/
+# 검색엔진(구글·네이버)과 AI 검색 크롤러를 모두 허용합니다.
+# 고객별 계약진행현황(/status/)은 개인 진행 정보이므로 제외합니다.
+
+User-agent: *
+Allow: /
+Disallow: /status/
+Disallow: /status
+
+User-agent: Googlebot
+Allow: /
+Disallow: /status/
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Yeti
+Allow: /
+Disallow: /status/
+
+User-agent: NaverBot
+Allow: /
+Disallow: /status/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /status/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /status/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /status/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /status/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /status/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /status/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /status/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+Disallow: /status/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /status/
+
+Sitemap: https://a01034111723-dev.github.io/dodam-daejeon-apt/sitemap.xml

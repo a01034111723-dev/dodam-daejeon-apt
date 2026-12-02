@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/images/og-cover.png</image:loc>
+      <image:title>도담부동산 · 대전 아파트·분양권 실거래가</image:title>
+    </image:image>
+  </url>
+</urlset>
