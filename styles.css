@@ -247,11 +247,13 @@ em{font-style:normal;color:var(--emerald)}
 .loan-rate{margin-top:8px}
 .loan-rate-label{font-size:21px;font-weight:800;letter-spacing:-.045em;color:var(--forest);font-variant-numeric:tabular-nums}
 .loan-note{margin:6px 0 0;font-size:11.5px;line-height:1.62;color:#5A665F;letter-spacing:-.015em}
+.loan-count{margin:2px 0 10px;font-size:12px;color:var(--muted);letter-spacing:-.015em}
+.loan-count b{color:var(--forest);font-weight:750;font-variant-numeric:tabular-nums}
 .loan-facts{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}
 .loan-fact{font-size:10.5px;font-weight:700;color:var(--emerald-dark);background:var(--mint);border-radius:6px;padding:3px 7px;letter-spacing:-.01em}
 .loan-conds{margin:9px 0 0;padding:0;list-style:none;display:grid;gap:4px}
-.loan-conds li{position:relative;padding-left:12px;font-size:11.5px;line-height:1.55;color:#4F5B54;letter-spacing:-.015em}
-.loan-conds li::before{content:"";position:absolute;left:0;top:6px;width:4px;height:4px;border-radius:50%;background:#C3CFC6}
+.loan-conds li{position:relative;padding-left:11px;font-size:11.5px;line-height:1.55;color:#4F5B54;letter-spacing:-.015em}
+.loan-conds li::before{content:"";position:absolute;left:1px;top:7px;width:4px;height:4px;border-radius:50%;background:#9FB3A7}
 .loan-prefer{margin:9px 0 0;font-size:11.5px;line-height:1.55;color:#4F5B54;letter-spacing:-.015em}
 .loan-prefer b{color:var(--emerald-dark);font-weight:750;margin-right:3px}
 
@@ -438,6 +440,10 @@ em{font-style:normal;color:var(--emerald)}
   .card{padding:16px 18px}
   .card-title{font-size:15.5px}
   .price{font-size:21px}
+}
+@media (max-width:400px){
+  .tab{font-size:11px;padding:9px 2px;letter-spacing:-.035em}
+  .tabs{gap:3px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}

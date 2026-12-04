@@ -31,7 +31,8 @@ const el = {
   statLabel1: $('statLabel1'), statLabel2: $('statLabel2'), statLabel3: $('statLabel3'),
   loanPanel: $('loanPanel'), loanBase: $('loanBase'), loanCards: $('loanCards'),
   loanChecklist: $('loanChecklist'), loanComplex: $('loanComplex'),
-  loanTips: $('loanTips'), loanNotice: $('loanNotice'),
+  loanTips: $('loanTips'), loanNotice: $('loanNotice'), loanCount: $('loanCount'),
+  listHead: document.querySelector('.list-head'),
 };
 
 /* ---------- helpers ---------- */
@@ -156,8 +157,10 @@ function renderAll() {
   el.search.closest('.search').hidden = isNews || isLoan;
   el.loanPanel.hidden = !isLoan;
   el.list.hidden = isLoan;
+  el.listHead.hidden = isLoan;
   el.more.hidden = true;
   el.empty.hidden = true;
+  el.chips.setAttribute('aria-label', isLoan ? '대출 유형' : isNews ? '소식 구분' : '자치구 필터');
   renderSummary();
   if (isLoan) renderLoan();
   else if (isNews) renderNews();
@@ -347,7 +350,7 @@ function renderLoanSummary() {
   el.statMax.innerHTML = market ? `${rateLabel(market.rateMin)}<span class="unit">%</span>` : '-';
   el.statMaxSub.textContent = market ? `${market.institution} ${market.name}` : '자료 없음';
   el.statRecent.innerHTML = policy ? `${rateLabel(policy.rateMin)}<span class="unit">%</span>` : '-';
-  el.statRecentSub.textContent = policy ? `${policy.name}·지방 0.2%p 인하` : '자료 없음';
+  el.statRecentSub.textContent = policy ? `${policy.name}` : '자료 없음';
 }
 
 function renderLoan() {
@@ -397,7 +400,8 @@ function renderLoan() {
     </article>`;
   }).join('');
 
-  el.resultLine.innerHTML = `<b>${list.length}</b>개 상품` +
+  el.resultLine.innerHTML = '';
+  el.loanCount.innerHTML = `<b>${list.length}</b>개 상품` +
     (state.loanType === 'all' ? '' : ` · ${esc(typeName(state.loanType))}`);
   el.filterNote.hidden = true;
 
