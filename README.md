@@ -16,7 +16,8 @@ manifest.webmanifest  PWA 설정
 sw.js                 오프라인 캐시 (data/*.json 은 네트워크 우선)
 data/apt-trades.json      아파트 매매 실거래 (구·동·단지·면적·층·준공년도·계약일·금액·거래유형·해제)
 data/presale-trades.json  분양권 매매 실거래 (위와 동일 + 분양권/입주권 구분)
-data/news.json            개발소식 (날짜·지역·제목·요약·출처)
+data/news.json            단지소식·개발소식 (날짜·지역·단지·구분·제목·요약·출처)
+data/loan-rates.json      대출·우대금리 (유형별 상품·금리·한도·조건·우대 체크리스트·기준일·출처)
 data/meta.json            갱신일·기간·건수·유의사항·상담 연락처
 ```
 

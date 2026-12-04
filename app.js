@@ -8,10 +8,12 @@ const WEEK = ['일', '월', '화', '수', '목', '금', '토'];
 const state = {
   tab: 'apt',
   gu: '전체',
+  newsCat: '전체',
+  loanType: 'all',
   query: '',
   sort: 'date',
   shown: PAGE_SIZE,
-  data: { apt: [], presale: [], news: [], meta: null },
+  data: { apt: [], presale: [], news: [], loans: null, meta: null },
   ready: false,
 };
 
@@ -27,6 +29,9 @@ const el = {
   statMax: $('statMax'), statMaxSub: $('statMaxSub'),
   statRecent: $('statRecent'), statRecentSub: $('statRecentSub'),
   statLabel1: $('statLabel1'), statLabel2: $('statLabel2'), statLabel3: $('statLabel3'),
+  loanPanel: $('loanPanel'), loanBase: $('loanBase'), loanCards: $('loanCards'),
+  loanChecklist: $('loanChecklist'), loanComplex: $('loanComplex'),
+  loanTips: $('loanTips'), loanNotice: $('loanNotice'),
 };
 
 /* ---------- helpers ---------- */
@@ -84,18 +89,19 @@ async function loadJSON(path, fallback) {
 }
 
 async function boot() {
-  const [apt, presale, news, meta] = await Promise.all([
+  const [apt, presale, news, loans, meta] = await Promise.all([
     loadJSON('data/apt-trades.json', []),
     loadJSON('data/presale-trades.json', []),
     loadJSON('data/news.json', []),
+    loadJSON('data/loan-rates.json', null),
     loadJSON('data/meta.json', null),
   ]);
-  state.data = { apt, presale, news, meta };
+  state.data = { apt, presale, news, loans, meta };
   state.ready = true;
 
   const params = new URLSearchParams(location.search);
   const t = params.get('tab');
-  if (t === 'presale' || t === 'news') state.tab = t;
+  if (t === 'presale' || t === 'news' || t === 'loan') state.tab = t;
 
   bind();
   renderAll();
@@ -144,54 +150,60 @@ function renderAll() {
     b.setAttribute('aria-selected', on ? 'true' : 'false');
   });
   const isNews = state.tab === 'news';
-  el.controls.hidden = isNews;
-  el.sort.closest('.select-wrap').hidden = isNews;
+  const isLoan = state.tab === 'loan';
+  el.controls.hidden = false;
+  el.sort.closest('.select-wrap').hidden = isNews || isLoan;
+  el.search.closest('.search').hidden = isNews || isLoan;
+  el.loanPanel.hidden = !isLoan;
+  el.list.hidden = isLoan;
+  el.more.hidden = true;
+  el.empty.hidden = true;
   renderSummary();
-  if (isNews) renderNews(); else renderList();
+  if (isLoan) renderLoan();
+  else if (isNews) renderNews();
+  else renderList();
+}
+
+function chipHTML(kind, value, label, count, active) {
+  return `<button type="button" class="chip${active ? ' is-active' : ''}" data-${kind}="${esc(value)}"
+      role="button" aria-pressed="${active}">${esc(label)}<span class="cnt">${count}</span></button>`;
 }
 
 function renderChips() {
-  if (state.tab === 'news') return;
+  if (state.tab === 'news') { renderNewsChips(); return; }
+  if (state.tab === 'loan') { renderLoanChips(); return; }
   const src = rows();
   el.chips.innerHTML = GU_ORDER.map((g) => {
     const n = src.filter((r) => !r.canceled && (g === '전체' || r.gu === g)).length;
     if (g !== '전체' && n === 0) return '';
-    return `<button type="button" class="chip${state.gu === g ? ' is-active' : ''}" data-gu="${esc(g)}"
-      role="button" aria-pressed="${state.gu === g}">${esc(g)}<span class="cnt">${n}</span></button>`;
+    return chipHTML('gu', g, g, n, state.gu === g);
+  }).join('');
+}
+
+function renderNewsChips() {
+  const news = state.data.news || [];
+  const cats = ['전체', '단지소식', '개발소식'];
+  el.chips.innerHTML = cats.map((c) => {
+    const n = c === '전체' ? news.length : news.filter((x) => x.category === c).length;
+    return chipHTML('newscat', c, c, n, state.newsCat === c);
+  }).join('');
+}
+
+function renderLoanChips() {
+  const loans = state.data.loans || {};
+  const items = Array.isArray(loans.items) ? loans.items : [];
+  const types = Array.isArray(loans.types) ? loans.types : [];
+  const total = chipHTML('loantype', 'all', '전체', items.length, state.loanType === 'all');
+  el.chips.innerHTML = total + types.map((t) => {
+    const n = items.filter((x) => x.type === t.id).length;
+    return chipHTML('loantype', t.id, t.label, n, state.loanType === t.id);
   }).join('');
 }
 
 function renderSummary() {
   if (!state.ready) return;
-  const isNews = state.tab === 'news';
-
-  if (isNews) {
-    el.statLabel1.textContent = '총 소식';
-    el.statLabel2.textContent = '다음 일정';
-    el.statLabel3.textContent = '최근 소식일';
-    const news = state.data.news || [];
-    const total = news.length;
-    const latest = news.reduce((m, n) => (n.date > m ? n.date : m), '');
-    const today = new Date().toISOString().slice(0, 10);
-    const upcoming = news
-      .filter((n) => n.nextDate && n.nextDate >= today)
-      .sort((a, b) => (a.nextDate < b.nextDate ? -1 : 1))[0];
-
-    el.statCount.innerHTML = `${total}<span class="unit">건</span>`;
-    el.statCountSub.textContent = '도안·대전 개발소식';
-    el.statMax.classList.remove('sm');
-    if (upcoming) {
-      el.statMax.textContent = shortDate(upcoming.nextDate);
-      el.statMax.classList.remove('sm');
-      el.statMaxSub.textContent = upcoming.nextLabel || '예정 일정';
-    } else {
-      el.statMax.textContent = '-';
-      el.statMaxSub.textContent = '예정 일정 없음';
-    }
-    el.statRecent.textContent = latest ? shortDate(latest) : '-';
-    el.statRecentSub.textContent = '최근 소식일';
-    return;
-  }
+  if (state.tab === 'loan') { renderLoanSummary(); return; }
+  if (state.tab === 'news') { renderNewsSummary(); return; }
 
   const list = filtered();
   el.statLabel1.textContent = state.tab === 'presale' ? '총 분양권 거래' : '총 거래건수';
@@ -280,17 +292,149 @@ function renderList() {
   }
 }
 
+function renderNewsSummary() {
+  const all = state.data.news || [];
+  const news = state.newsCat === '전체' ? all : all.filter((n) => (n.category || '개발소식') === state.newsCat);
+  const complexN = news.filter((n) => n.category === '단지소식').length;
+  const devN = news.length - complexN;
+  const latest = news.reduce((m, n) => (n.date > m ? n.date : m), '');
+  const today = new Date().toISOString().slice(0, 10);
+  const upcoming = news
+    .filter((n) => n.nextDate && n.nextDate >= today)
+    .sort((a, b) => (a.nextDate < b.nextDate ? -1 : 1))[0];
+
+  el.statLabel1.textContent = '총 소식';
+  el.statLabel2.textContent = '다음 일정';
+  el.statLabel3.textContent = '최근 소식일';
+  el.statCount.innerHTML = `${news.length}<span class="unit">건</span>`;
+  el.statCountSub.textContent = `단지소식 ${complexN} · 개발소식 ${devN}`;
+  el.statMax.classList.remove('sm');
+  if (upcoming) {
+    el.statMax.textContent = shortDate(upcoming.nextDate);
+    el.statMaxSub.textContent = upcoming.nextLabel || '예정 일정';
+  } else {
+    el.statMax.textContent = '-';
+    el.statMaxSub.textContent = '예정 일정 없음';
+  }
+  el.statRecent.textContent = latest ? shortDate(latest) : '-';
+  el.statRecentSub.textContent = '최근 소식일';
+}
+
+function lowestOf(items) {
+  const arr = (items || []).filter((i) => typeof i.rateMin === 'number');
+  if (!arr.length) return null;
+  return arr.reduce((a, b) => (b.rateMin < a.rateMin ? b : a));
+}
+
+function rateLabel(n) {
+  return Number(n).toFixed(2);
+}
+
+function renderLoanSummary() {
+  const loans = state.data.loans || {};
+  const items = Array.isArray(loans.items) ? loans.items : [];
+  const base = loans.baseRate || {};
+  const market = lowestOf(items.filter((i) => i.type === 'buy' || i.type === 'presale'));
+  const policy = lowestOf(items.filter((i) => i.type === 'policy'));
+
+  el.statLabel1.textContent = '기준금리';
+  el.statLabel2.textContent = '주담대 최저';
+  el.statLabel3.textContent = '정책대출 최저';
+
+  el.statCount.innerHTML = `${esc(String(base.value || '-').replace('연 ', ''))}`;
+  el.statCountSub.textContent = '2026-11-26 0.25%p 인상';
+  el.statMax.classList.remove('sm');
+  el.statMax.innerHTML = market ? `${rateLabel(market.rateMin)}<span class="unit">%</span>` : '-';
+  el.statMaxSub.textContent = market ? `${market.institution} ${market.name}` : '자료 없음';
+  el.statRecent.innerHTML = policy ? `${rateLabel(policy.rateMin)}<span class="unit">%</span>` : '-';
+  el.statRecentSub.textContent = policy ? `${policy.name}·지방 0.2%p 인하` : '자료 없음';
+}
+
+function renderLoan() {
+  renderLoanChips();
+  const loans = state.data.loans || {};
+  const items = Array.isArray(loans.items) ? loans.items : [];
+  const types = Array.isArray(loans.types) ? loans.types : [];
+  const order = types.map((t) => t.id);
+  const list = items
+    .filter((i) => state.loanType === 'all' || i.type === state.loanType)
+    .slice()
+    .sort((a, b) => (order.indexOf(a.type) - order.indexOf(b.type))
+      || (Number(b.highlight) - Number(a.highlight))
+      || (a.rateMin - b.rateMin));
+
+  const base = loans.baseRate || {};
+  el.loanBase.innerHTML = base.value
+    ? `<div class="base-pill"><span>${esc(base.label || '기준금리')}</span><strong>${esc(base.value)}</strong></div>
+       <p class="base-note">${esc(base.note || '')}</p>`
+    : '';
+
+  const typeName = (id) => {
+    const t = types.find((x) => x.id === id);
+    return t ? t.label : '';
+  };
+
+  el.loanCards.innerHTML = list.map((it) => {
+    const prefer = (it.prefer || []).slice(0, 3).join(' · ');
+    return `<article class="card loan-card">
+      <div class="card-top">
+        <div class="loan-title-wrap">
+          <span class="loan-inst">${esc(it.institution)} · ${esc(typeName(it.type))}</span>
+          <h2 class="card-title">${esc(it.name)}</h2>
+        </div>
+        ${it.badge ? `<span class="loan-badge">${esc(it.badge)}</span>` : ''}
+      </div>
+      <div class="loan-rate"><span class="loan-rate-label">${esc(it.rateText)}</span></div>
+      ${it.rateNote ? `<p class="loan-note">${esc(it.rateNote)}</p>` : ''}
+      <div class="loan-facts"><span class="loan-fact">한도 ${esc(it.limitText)}</span></div>
+      ${it.conditions && it.conditions.length ? `<ul class="loan-conds">${it.conditions.slice(0, 3).map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+      ${prefer ? `<p class="loan-prefer"><b>우대</b> ${esc(prefer)}</p>` : ''}
+      <div class="news-foot">
+        <span class="news-source">${esc(it.basis || '')} · ${esc((it.source && it.source.name) || '출처')}</span>
+        ${it.source && it.source.url ? `<a class="news-link" href="${esc(it.source.url)}" target="_blank" rel="noopener noreferrer">출처 보기
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-7 7M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>` : ''}
+      </div>
+    </article>`;
+  }).join('');
+
+  el.resultLine.innerHTML = `<b>${list.length}</b>개 상품` +
+    (state.loanType === 'all' ? '' : ` · ${esc(typeName(state.loanType))}`);
+  el.filterNote.hidden = true;
+
+  el.loanChecklist.innerHTML = (loans.checklist || []).map((c) => `
+    <li class="check-item">
+      <div class="check-head"><strong>${esc(c.item)}</strong><span>${esc(c.effect)}</span></div>
+      <p>${esc(c.how)}</p>
+    </li>`).join('');
+
+  el.loanComplex.innerHTML = (loans.complexGuide || []).map((g) => `
+    <div class="cg-item">
+      <h4>${esc(g.title)}</h4>
+      <p>${esc(g.body)}</p>
+    </div>`).join('');
+
+  el.loanTips.innerHTML = (loans.tips || []).map((t) => `<li>${esc(t)}</li>`).join('');
+  el.loanNotice.textContent = loans.notice || '';
+}
+
 function renderNews() {
-  const news = (state.data.news || []).slice()
+  renderNewsChips();
+  const all = state.data.news || [];
+  const news = (state.newsCat === '전체' ? all : all.filter((n) => (n.category || '개발소식') === state.newsCat))
+    .slice()
     .sort((a, b) => (a.date < b.date ? 1 : -1));
-  el.resultLine.innerHTML = `<b>${news.length}</b>건의 개발소식`;
+  const complexN = news.filter((n) => n.category === '단지소식').length;
+  el.resultLine.innerHTML = `<b>${news.length}</b>건의 소식` +
+    (state.newsCat === '전체' ? ` <span style="color:#6E7A73">· 단지소식 ${complexN} · 개발소식 ${news.length - complexN}</span>` : '');
   el.filterNote.hidden = true;
   el.list.innerHTML = news.map((n) => `
     <article class="news-card">
       <div class="news-top">
+        <span class="news-cat${n.category === '단지소식' ? ' is-complex' : ''}">${esc(n.category || '개발소식')}</span>
         <span class="news-date">${esc(dateLabel(n.date))}</span>
         <span class="news-region">${esc(n.region)}</span>
       </div>
+      ${n.complex ? `<p class="news-complex">${esc(n.complex)}</p>` : ''}
       <h3>${esc(n.title)}</h3>
       <p class="news-sum">${esc(n.summary)}</p>
       ${n.nextDate ? `<p class="news-next">📌 ${esc(shortDate(n.nextDate))} · ${esc(n.nextLabel || '예정')}</p>` : ''}
@@ -312,6 +456,8 @@ function bind() {
     b.addEventListener('click', () => {
       state.tab = b.dataset.tab;
       state.gu = '전체';
+      state.newsCat = '전체';
+      state.loanType = 'all';
       state.query = '';
       state.shown = PAGE_SIZE;
       el.search.value = '';
@@ -325,6 +471,16 @@ function bind() {
   el.chips.addEventListener('click', (e) => {
     const chip = e.target.closest('.chip');
     if (!chip) return;
+    if (chip.dataset.loantype) {
+      state.loanType = chip.dataset.loantype;
+      renderAll();
+      return;
+    }
+    if (chip.dataset.newscat) {
+      state.newsCat = chip.dataset.newscat;
+      renderAll();
+      return;
+    }
     state.gu = chip.dataset.gu;
     state.shown = PAGE_SIZE;
     renderAll();

@@ -1,13 +1,13 @@
 /* 도담부동산 실거래가 · 서비스 워커 */
-const VERSION = 'dodam-v4';
+const VERSION = 'dodam-v5';
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
 const SHELL_FILES = [
   './',
   'index.html',
-  'styles.css?v=20261202',
-  'app.js?v=20261202',
+  'styles.css?v=20261204',
+  'app.js?v=20261204',
   'icon.svg',
   'manifest.webmanifest',
   'icons/icon-192.png',
