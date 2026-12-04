@@ -24,6 +24,18 @@
 "kind": "분양권"
 },
 {
+"gu": "중구",
+"dong": "문화동",
+"name": "e편한세상 서대전역 센트로",
+"area": 73.34,
+"floor": "20",
+"date": "2026-12-02",
+"amount": 51437,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "동구",
 "dong": "성남동",
 "name": "대전 성남 우미린 뉴시티",
@@ -79,6 +91,18 @@
 "floor": "30",
 "date": "2026-12-01",
 "amount": 62580,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "봉명동",
+"name": "유성 하늘채 하이에르",
+"area": 84.96,
+"floor": "22",
+"date": "2026-12-01",
+"amount": 76330,
 "deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
@@ -416,6 +440,18 @@
 "date": "2026-11-24",
 "amount": 53595,
 "deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "중구",
+"dong": "문화동",
+"name": "e편한세상 서대전역 센트로",
+"area": 73.34,
+"floor": "4",
+"date": "2026-11-24",
+"amount": 54946,
+"deal": "직거래",
 "canceled": false,
 "kind": "분양권"
 },
@@ -860,6 +896,18 @@
 "date": "2026-11-17",
 "amount": 36470,
 "deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "학하동",
+"name": "포레나 대전학하 1단지",
+"area": 84.0,
+"floor": "18",
+"date": "2026-11-17",
+"amount": 71354,
+"deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
 },
