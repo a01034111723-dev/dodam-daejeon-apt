@@ -33,7 +33,7 @@ git add data && git commit -m "data: 실거래가 갱신" && git push
 
 - `robots.txt` — Googlebot·Yeti(네이버)·GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended 등 검색·AI 크롤러 허용. 고객 계약현황 `/status/`는 개인 진행정보라 제외.
 - `sitemap.xml` — 메인 URL(일 1회 갱신) + OG 이미지. `lastmod`는 데이터 갱신일에 맞춰 고치면 됩니다.
-- `index.html` — canonical·og·twitter 메타, JSON-LD(`RealEstateAgent`+`LocalBusiness`, `WebSite`, `WebPage`, `FAQPage` 6문항), 본문 하단 단지·FAQ·소개 섹션.
+- `index.html` — canonical·og·twitter 메타, JSON-LD(`RealEstateAgent`+`LocalBusiness`, `WebSite`, `WebPage`, `FAQPage` 8문항), 본문 하단 단지·FAQ·소개 섹션.
 - `images/og-cover.png` — SNS·AI 미리보기 카드(1200×630).
 - 소유확인: `google6c0dc1345f8e2f33.html`(Google Search Console) + `<meta name="google-site-verification">` 태그. **이 파일과 태그는 지우면 소유확인이 풀립니다.**
 - FAQ 문구를 고칠 때는 화면(`details`)과 JSON-LD `FAQPage`를 함께 고쳐야 합니다.
