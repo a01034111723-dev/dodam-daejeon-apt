@@ -1,5 +1,5 @@
 /* 도담부동산 실거래가 · 서비스 워커 */
-const VERSION = 'dodam-v13';
+const VERSION = 'dodam-v14';
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
