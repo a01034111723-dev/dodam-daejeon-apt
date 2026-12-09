@@ -10,6 +10,7 @@
   var modePill = document.getElementById('modePill');
   var brandSub = document.getElementById('brandSub');
   var topCall = document.getElementById('topCall');
+  var topKakao = document.getElementById('topKakao');
 
   D.foot = document.getElementById('foot');
 
@@ -24,6 +25,7 @@
       modePill.hidden = true;
     }
     if (topCall) topCall.hidden = !!(pill && cls === 'demo');
+    if (topKakao) topKakao.hidden = !!(pill && cls === 'demo');
   };
 
   function renderError(title, body, withCall) {

@@ -11,6 +11,7 @@ a.brand{text-decoration:none;color:inherit}
   border-radius:999px;padding:5px 10px;text-decoration:none;white-space:nowrap;
 }
 .topbar-call svg{width:13px;height:13px;stroke-width:2}
+.topbar-kakao{background:#FEE500;border-color:#F2D900;color:#3C1E1E}
 
 /* ---------- 공통 히어로 ---------- */
 .g-hero{padding:26px 2px 14px}
@@ -320,6 +321,11 @@ a.brand{text-decoration:none;color:inherit}
 .calc-note svg{flex:none;width:13px;height:13px;margin-top:1px;color:#A9B1AA}
 
 /* ---------- 상담 카드 확장 ---------- */
+.btn-kakao{
+  margin-top:8px;background:#FEE500;color:#3C1E1E;border-color:#F2D900;
+  box-shadow:0 8px 20px -16px rgba(60,30,30,.7);
+}
+.foot-line a{color:var(--emerald-dark);font-weight:650;text-decoration:none}
 .contact-links{margin-top:11px;display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--line-soft);padding-top:6px}
 .contact-links a{
   display:flex;align-items:center;gap:7px;text-decoration:none;

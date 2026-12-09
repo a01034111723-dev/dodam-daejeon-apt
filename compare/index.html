@@ -66,6 +66,12 @@ th { background: #f1f5f9; font-weight: 700; color: var(--muted); }
 }
 .btn-call { background: #15803d; color: #fff; }
 .btn-sms { background: #f1f5f9; color: #0f172a; }
+.btn-kakao { background: #FEE500; color: #3C1E1E; }
+@media (max-width: 400px) {
+  .footer-bar { padding: 9px 12px calc(9px + env(safe-area-inset-bottom)); gap: 6px; }
+  .btn { padding: 8px 10px; font-size: 12.5px; }
+  .footer-bar strong { font-size: 13px; }
+}
 </style>
 </head>
 <body>
@@ -100,6 +106,7 @@ th { background: #f1f5f9; font-weight: 700; color: var(--muted); }
   </div>
   <div class="btns">
     <a class="btn btn-sms" href="sms:01034111723">문자</a>
+    <a class="btn btn-kakao" href="https://open.kakao.com/o/sXzVAy0b" target="_blank" rel="noopener">카톡</a>
     <a class="btn btn-call" href="tel:01034111723">📞 전화 문의</a>
   </div>
 </div>

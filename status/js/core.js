@@ -12,6 +12,7 @@
   D.HOME = 'https://dodam.daejeon.kr/';
   D.APP = 'https://a01034111723-dev.github.io/dodam-daejeon-apt/';
   D.BLOG = 'https://blog.naver.com/nma86';
+  D.KAKAO = 'https://open.kakao.com/o/sXzVAy0b';
   D.YT = 'https://www.youtube.com/@dodam-namsojang';
   D.SHEET = 'https://docs.google.com/spreadsheets/d/1HRxZnA-RzGdVjPflwR13CTRD8D_M33Uj0nauvPNymlw/edit';
   D.WD = ['일', '월', '화', '수', '목', '금', '토'];

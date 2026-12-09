@@ -17,6 +17,7 @@
         '<a class="btn btn-call" href="tel:' + D.TEL + '">' + D.ico.phone + '전화 <span class="num">' + D.PHONE + '</span></a>' +
         '<a class="btn btn-sms" href="sms:' + D.TEL + '">' + D.ico.sms + '문자 보내기</a>' +
       '</div>' +
+      '<a class="btn btn-kakao" href="' + D.KAKAO + '" target="_blank" rel="noopener">' + D.ico.chat + '카카오톡 오픈채팅 상담</a>' +
       '<div class="contact-links">' +
         '<a href="tel:' + D.TEL_OFFICE + '">' + D.ico.phone + '사무실 ' + D.OFFICE + '</a>' +
         '<a href="' + D.HOME + '" target="_blank" rel="noopener">' + D.ico.home + '도담부동산 홈페이지</a>' +
@@ -34,6 +35,7 @@
   D.footerHtml = function (extra) {
     return '<p class="foot-line">도담공인중개사사무소 · 대표 남미애 · 대전광역시 유성구 도안대로 311, 더샵 도안트위넌스 2단지 상가 104호</p>' +
       '<p class="foot-line">사무실 ' + D.OFFICE + ' · 휴대폰 ' + D.PHONE + '</p>' +
+      '<p class="foot-line"><a href="' + D.KAKAO + '" target="_blank" rel="noopener">카카오톡 오픈채팅으로 상담하기</a></p>' +
       '<p class="foot-line dim">' + (extra || '이 페이지는 고객 안내용으로 검색에 노출되지 않습니다.') + '</p>';
   };
 

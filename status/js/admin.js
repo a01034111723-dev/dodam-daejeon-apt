@@ -48,7 +48,15 @@
           '<button class="mini-btn dark" type="button" data-kakao-guide="' + t.id + '">' + D.ico.chat + '카톡 문구</button>' +
         '</div>' +
       '</div>';
-    }).join('');
+    }).join('') +
+      '<div class="adm-row">' +
+        '<div class="adm-row-main"><span class="adm-no">💬</span>' +
+          '<div><strong>도담부동산 오픈카톡</strong><span>손님께 보낼 오픈채팅 주소 · 광고·블로그·프로필에도 쓰실 수 있습니다</span></div></div>' +
+        '<div class="adm-row-btns">' +
+          '<a class="mini-btn" href="' + D.KAKAO + '" target="_blank" rel="noopener">' + D.ico.arrow + '열어보기</a>' +
+          '<button class="mini-btn dark" type="button" data-copy-kakao="1">' + D.ico.link + '주소 복사</button>' +
+        '</div>' +
+      '</div>';
   }
 
   function clientRows(clients) {
@@ -156,6 +164,8 @@
 
       if (t.hasAttribute('data-copy-guide')) {
         D.copyThen(D.guideUrl(t.getAttribute('data-copy-guide')), '안내 링크를 복사했습니다');
+      } else if (t.hasAttribute('data-copy-kakao')) {
+        D.copyThen(D.KAKAO, '오픈카톡 주소를 복사했습니다');
       } else if (t.hasAttribute('data-kakao-guide')) {
         D.copyThen(guideMsg(t.getAttribute('data-kakao-guide')), '카톡 문구를 복사했습니다');
       } else if (t.hasAttribute('data-copy-client')) {

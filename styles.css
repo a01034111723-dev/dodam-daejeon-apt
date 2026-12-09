@@ -422,6 +422,21 @@ em{font-style:normal;color:var(--emerald)}
 }
 .call-btn svg{width:17px;height:17px;stroke-width:1.9}
 .call-num{margin-left:2px;font-size:13px;font-weight:700;color:#4A5E52;font-variant-numeric:tabular-nums}
+.cta-btns{position:relative;display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.cta-btns .call-btn{margin-top:0}
+.kakao-btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px;border-radius:14px;background:#FEE500;color:#3C1E1E;
+  font-size:14px;font-weight:800;letter-spacing:-.02em;text-decoration:none;
+  box-shadow:0 8px 22px -14px rgba(0,0,0,.55);
+}
+.kakao-btn svg{width:17px;height:17px;stroke-width:1.9}
+.loan-kakao{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  margin-top:9px;font-size:12px;font-weight:700;color:var(--emerald-dark);
+  text-decoration:none;letter-spacing:-.01em;
+}
+.loan-kakao svg{width:14px;height:14px;stroke-width:1.9}
 .cta-org{margin:13px 0 0;text-align:center;font-size:11px;color:#8FA79A;letter-spacing:-.01em;position:relative}
 
 /* ---------- footer ---------- */
