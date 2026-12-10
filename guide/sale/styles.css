@@ -1061,3 +1061,31 @@ body[data-app]:not([data-app="hub"]) .share-toast{background:var(--app-deep2);bo
 .bwp-check li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:var(--app-accent)}
 .bwp-check b{color:var(--app-ink);font-weight:800}
 .bwp-note{margin:10px 0 0;font-size:11.5px;line-height:1.66;color:var(--muted)}
+
+/* ── 인쇄 보정 (도담) ──────────────────────────────────────────
+   body[data-app] 색 규칙이 인쇄용 밝은 배경 규칙보다 우선해
+   히어로·푸터가 어두운 배경에 검은 글자로 찍히던 문제를 바로잡는다.
+   화면 표시에는 영향이 없다(@media print 전용). */
+@media print{
+  body[data-app]:not([data-app="hub"]) .hero{
+    background:#fff !important;
+    color:#000 !important;
+    padding:0 0 12px !important;
+    border-bottom:2px solid #13294B;
+  }
+  body[data-app]:not([data-app="hub"]) .hero::after{display:none !important}
+  body[data-app]:not([data-app="hub"]) .hero h1,
+  body[data-app]:not([data-app="hub"]) .hero h1 span{
+    color:#13294B !important;background:none !important;box-shadow:none !important;
+  }
+  body[data-app]:not([data-app="hub"]) .hero .eyebrow{color:#8C6722 !important}
+  body[data-app]:not([data-app="hub"]) .hero-lead,
+  body[data-app]:not([data-app="hub"]) .hero-lead b{color:#222 !important}
+  body[data-app]:not([data-app="hub"]) .assurebar{background:#fff !important}
+  body[data-app]:not([data-app="hub"]) .foot{background:#fff !important;border-top:1px solid #ccc}
+  .foot, .foot *{color:#333 !important}
+  .print-btn{display:none !important}
+  .foot .brand-mark-img{width:22px;height:22px}
+  .money-row,.safe-card,.fund-card,.contact-card,.check-card{break-inside:avoid}
+  a{text-decoration:none}
+}
