@@ -41,4 +41,14 @@
       <image:title>도담 상가 계약안심 — 건축물대장·권리금·사업자등록</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/bunyang/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/bunyang/og.png</image:loc>
+      <image:title>도담 분양권 계약안심 — 프리미엄·대출 승계·명의변경</image:title>
+    </image:image>
+  </url>
 </urlset>
