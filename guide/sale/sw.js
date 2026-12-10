@@ -3,7 +3,7 @@
  * network-first — 온라인이면 항상 최신, 실패하면 캐시. 이미지/아이콘은 stale-while-revalidate.
  * sw.js 자신은 캐시하지 않는다.
  */
-var VERSION = 'v4';
+var VERSION = 'v5';
 var STATIC_CACHE = 'dodam-sale-' + VERSION;
 var CACHE_PREFIX = 'dodam-sale-';
 var SCOPE = self.registration.scope;
