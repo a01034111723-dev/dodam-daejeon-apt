@@ -1087,5 +1087,8 @@ body[data-app]:not([data-app="hub"]) .share-toast{background:var(--app-deep2);bo
   .print-btn{display:none !important}
   .foot .brand-mark-img{width:22px;height:22px}
   .money-row,.safe-card,.fund-card,.contact-card,.check-card{break-inside:avoid}
+  body[data-app]:not([data-app="hub"]){background:#fff !important}
+  .sec-alt{background:#fff !important}
+  .foot{break-inside:avoid}
   a{text-decoration:none}
 }
