@@ -2,25 +2,59 @@
   "id": "/dodam-daejeon-apt/guide/sale/",
   "name": "도담 매매 계약안심",
   "short_name": "도담매매가이드",
-  "description": "도담공인중개사사무소가 아파트·분양권 매매 계약을 앞둔 고객님께 드리는 계약 안심 가이드. 계약금·중도금·잔금과 등기의 순서, 서류, 준비물 체크리스트, 취득세·중개보수 흐름을 안내합니다.",
+  "description": "도담공인중개사사무소가 아파트·주택 매매 계약을 앞둔 고객님께 드리는 계약 안심 가이드. 계약금·중도금·잔금과 등기의 순서, 매도용 인감증명서 같은 서류, 준비물 체크리스트, 취득세·중개보수 흐름을 쉬운 말로 안내합니다.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "portrait",
-  "background_color": "#FAF7F0",
-  "theme_color": "#133A2A",
-  "categories": ["finance", "productivity", "education"],
+  "background_color": "#FAF7F1",
+  "theme_color": "#213E8C",
+  "categories": [
+    "finance",
+    "productivity",
+    "education"
+  ],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "계약 진행 흐름", "short_name": "진행 흐름", "url": "./#flow" },
-    { "name": "준비물 체크리스트", "short_name": "준비물", "url": "./#checklist" },
-    { "name": "돈·세금 흐름", "short_name": "돈·세금", "url": "./#money" }
+    {
+      "name": "계약 진행 흐름",
+      "short_name": "진행 흐름",
+      "url": "./#flow"
+    },
+    {
+      "name": "준비물 체크리스트",
+      "short_name": "준비물",
+      "url": "./#checklist"
+    },
+    {
+      "name": "돈·세금 흐름",
+      "short_name": "돈·세금",
+      "url": "./#money"
+    }
   ]
 }
