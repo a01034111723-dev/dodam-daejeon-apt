@@ -480,3 +480,16 @@ a.brand{text-decoration:none;color:inherit}
 @media (prefers-reduced-motion:reduce){
   .type-card,.term-plus{transition:none!important}
 }
+
+/* ---------- 고객 공유용 매매 계약안심 가이드 링크 ---------- */
+.guide-public{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  margin-top:14px;padding:13px 15px;text-decoration:none;
+  background:var(--mint);border:1px solid var(--mint-line);border-radius:16px;
+  box-shadow:var(--shadow-sm);
+}
+.guide-public:active{transform:scale(.995)}
+.guide-public-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.guide-public-txt strong{font-size:12.5px;font-weight:800;letter-spacing:-.03em;color:var(--forest)}
+.guide-public-txt span{font-size:10.5px;line-height:1.5;color:#4F6357;letter-spacing:-.01em}
+.guide-public-go{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--emerald-dark);font-size:12px;font-weight:800}

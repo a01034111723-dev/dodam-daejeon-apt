@@ -1,15 +1,15 @@
 /* 도담부동산 계약 안내 · 현황판 전용 서비스 워커
    범위: /status/ 한정. 현황·고객 데이터는 항상 최신이어야 하므로 네트워크 우선. */
-const VERSION = 'dodam-v7-status';
+const VERSION = 'dodam-v8-status';
 const SHELL = VERSION + '-shell';
 const SHELL_FILES = [
   './',
   'index.html',
-  'guide.css?v=4',
+  'guide.css?v=5',
   'status.css?v=5',
   'js/core.js?v=3',
   'js/guide-data.js?v=2',
-  'js/guide.js?v=4',
+  'js/guide.js?v=5',
   'js/board.js?v=4',
   'js/admin.js?v=4',
   'js/app.js?v=3',

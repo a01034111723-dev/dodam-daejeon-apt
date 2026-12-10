@@ -380,7 +380,7 @@ img{max-width:100%}
   background:var(--paper);border:1px solid var(--line);border-radius:22px;
   padding:17px;box-shadow:var(--shadow-md);
 }
-.contact-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.contact-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .contact-person{display:flex;align-items:center;gap:11px;min-width:0}
 .person-mark{border-radius:14px;flex:none;display:block}
 .contact-person strong{display:block;font-size:15px;font-weight:850;letter-spacing:-.03em;color:var(--charcoal)}
@@ -510,9 +510,11 @@ img{max-width:100%}
 
 /* ---------- 넓은 화면 ---------- */
 @media (min-width:680px){
+  body{padding-bottom:0}
   .hero{padding-top:38px}
   .hero h1{font-size:31px}
-  .to-top{right:calc(50% - 300px)}
+  .quickbar{display:none}
+  .to-top{right:calc(50% - 300px);bottom:20px}
 }
 @media (min-width:900px){
   .to-top{right:calc(50% - 310px)}

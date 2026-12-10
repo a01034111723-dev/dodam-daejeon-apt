@@ -1,12 +1,12 @@
 /* 도담부동산 실거래가 · 서비스 워커 */
-const VERSION = 'dodam-v16';
+const VERSION = 'dodam-v17';
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
 const SHELL_FILES = [
   './',
   'index.html',
-  'styles.css?v=20261209a',
+  'styles.css?v=20261210a',
   'app.js?v=20261206a',
   'icon.svg',
   'manifest.webmanifest',
@@ -23,7 +23,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => !k.startsWith(VERSION)).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => k.startsWith('dodam-v') && !k.startsWith(VERSION)).map((k) => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });

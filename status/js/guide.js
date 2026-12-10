@@ -101,6 +101,12 @@
         '</ol>' +
       '</section>' +
 
+      '<a class="guide-public" href="../guide/sale/">' +
+        '<span class="guide-public-txt"><strong>고객에게 보낼 매매 계약안심 가이드</strong>' +
+          '<span>등기·서류·준비물 체크리스트 — 계약 전에 보내는 공유용 페이지</span></span>' +
+        '<span class="guide-public-go" aria-hidden="true">↗</span>' +
+      '</a>' +
+
       D.contactHtml({
         msg: '계약을 앞두고 있거나, 계약서 조항이 걸리시면 서명 전에 연락 주세요. 대표가 직접 확인하고 설명해 드립니다.',
         asks: [
