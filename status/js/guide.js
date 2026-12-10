@@ -36,6 +36,7 @@
     return '<p class="foot-line">도담공인중개사사무소 · 대표 남미애 · 대전광역시 유성구 도안대로 311, 더샵 도안트위넌스 2단지 상가 104호</p>' +
       '<p class="foot-line">사무실 ' + D.OFFICE + ' · 휴대폰 ' + D.PHONE + '</p>' +
       '<p class="foot-line"><a href="' + D.KAKAO + '" target="_blank" rel="noopener">카카오톡 오픈채팅으로 상담하기</a></p>' +
+      '<p class="foot-line"><a href="../guide/sale/">매매 계약안심 가이드 — 고객에게 보낼 공유용 페이지</a></p>' +
       '<p class="foot-line dim">' + (extra || '이 페이지는 고객 안내용으로 검색에 노출되지 않습니다.') + '</p>';
   };
 

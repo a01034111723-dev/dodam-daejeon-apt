@@ -11,4 +11,14 @@
       <image:title>도담부동산 · 도안리버파크 1·2·3·5단지 분양권 실거래가 · 대전 아파트·분양권 실거래가</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/sale/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/images/og-cover.png</image:loc>
+      <image:title>도담 매매 계약안심 — 계약금 보내기 전에 확인할 것</image:title>
+    </image:image>
+  </url>
 </urlset>
