@@ -1,0 +1,60 @@
+{
+  "id": "/dodam-daejeon-apt/guide/sangga/",
+  "name": "도담 상가 계약안심",
+  "short_name": "도담상가안심",
+  "description": "도담공인중개사사무소가 상가 매매·임대차를 앞둔 고객님께 드리는 계약 안심 가이드. 건축물대장 용도와 위반건축물, 권리금 계약서, 사업자등록과 확정일자, 부가세와 원상복구까지 쉬운 말로 안내합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#F9F4F2",
+  "theme_color": "#C35428",
+  "categories": [
+    "finance",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "계약 진행 흐름",
+      "short_name": "진행 흐름",
+      "url": "./#flow"
+    },
+    {
+      "name": "준비물 체크리스트",
+      "short_name": "준비물",
+      "url": "./#checklist"
+    },
+    {
+      "name": "돈·세금 흐름",
+      "short_name": "돈·세금",
+      "url": "./#money"
+    }
+  ]
+}

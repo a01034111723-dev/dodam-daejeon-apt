@@ -31,4 +31,14 @@
       <image:title>도담 전월세 계약안심 — 전입신고·확정일자로 보증금 지키기</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/sangga/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/sangga/og.png</image:loc>
+      <image:title>도담 상가 계약안심 — 건축물대장·권리금·사업자등록</image:title>
+    </image:image>
+  </url>
 </urlset>
