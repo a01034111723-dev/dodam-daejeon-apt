@@ -138,7 +138,7 @@ img{max-width:100%}
   background:var(--emerald);color:#F4FBF6;display:grid;place-items:center;margin-top:1px;
 }
 .assure-ico svg{width:14px;height:14px;stroke-width:2.6}
-.assure-txt{margin:0;font-size:12.5px;font-weight:800;color:var(--forest);letter-spacing:-.02em}
+.assure-txt{margin:0;font-size:12.5px;font-weight:800;color:var(--forest);letter-spacing:-.02em;word-break:keep-all}
 .assure-sub{margin:3px 0 0;font-size:11px;line-height:1.6;color:#4F6357;letter-spacing:-.01em;word-break:keep-all}
 
 /* ---------- 섹션 ---------- */
@@ -509,6 +509,9 @@ img{max-width:100%}
 .share-toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* ---------- 넓은 화면 ---------- */
+@media (max-width:420px){
+  .topbar-right .badge-guide{display:none}
+}
 @media (min-width:680px){
   body{padding-bottom:0}
   .hero{padding-top:38px}

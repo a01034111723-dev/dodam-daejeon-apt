@@ -1,7 +1,7 @@
 /* 도담부동산 · 매매 계약안심 가이드 서비스 워커 (범위 /guide/sale/)
  * 이 앱은 가이드 아래만 담당합니다. 화면·코드는 network-first(온라인이면 최신, 실패하면 저장본),
  * 아이콘은 stale-while-revalidate. sw.js 자신은 캐시하지 않습니다. */
-var VERSION = 'dodam-sale-v2';
+var VERSION = 'dodam-sale-v3';
 var CACHE = VERSION;
 var SHELL = [
   './',
