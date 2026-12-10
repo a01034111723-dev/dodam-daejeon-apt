@@ -451,6 +451,20 @@ em{font-style:normal;color:var(--emerald)}
   box-shadow:0 8px 22px -14px rgba(0,0,0,.55);
 }
 .kakao-btn svg{width:17px;height:17px;stroke-width:1.9}
+/* ---------- 블로그·유튜브 채널 바로가기 ---------- */
+.cta-channels{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.channel-btn{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  padding:12px 8px;border-radius:14px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.17);
+  color:#E6F0E9;font-size:13px;font-weight:700;letter-spacing:-.02em;
+  text-decoration:none;text-align:center;
+}
+.channel-btn svg{flex:none;width:16px;height:16px;stroke-width:1.9}
+.channel-btn:active{background:rgba(255,255,255,.13)}
+@media (hover:hover){
+  .channel-btn:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.3)}
+}
 .loan-kakao{
   display:flex;align-items:center;justify-content:center;gap:5px;
   margin-top:9px;font-size:12px;font-weight:700;color:var(--emerald-dark);
@@ -463,6 +477,9 @@ em{font-style:normal;color:var(--emerald)}
 .foot{padding:26px 4px 10px;padding-bottom:calc(10px + var(--sat))}
 .foot-notice{margin:0 0 10px;font-size:10.5px;line-height:1.7;color:#98A19A;letter-spacing:-.01em}
 .foot-updated{margin:0;font-size:10.5px;color:#98A19A;letter-spacing:-.01em}
+.foot-channels{margin:12px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:10.5px;color:#98A19A}
+.foot-channels a{color:var(--emerald-dark);font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.foot-channels span{color:#C8CFC9}
 .foot-brand{margin:12px 0 0;font-size:10.5px;color:#B3BBB4;letter-spacing:-.01em}
 
 /* ---------- install sheet ---------- */
