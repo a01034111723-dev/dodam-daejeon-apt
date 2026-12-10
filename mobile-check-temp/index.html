@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>임시 레이아웃 확인</title>
+<style>
+  body{margin:0;background:#2b2b2b;font-family:system-ui,sans-serif;color:#eee}
+  .row{display:flex;gap:16px;padding:16px;align-items:flex-start}
+  iframe{border:0;background:#fff;display:block}
+  #m{width:390px;height:900px}
+</style>
+</head>
+<body>
+<div class="row">
+  <iframe id="m" scrolling="no" src="../guide/sangga/" title="390"></iframe>
+</div>
+<script>
+  window.__measure = function () {
+    var f = document.getElementById('m');
+    var doc = f.contentDocument;
+    var w = f.contentWindow;
+    if (!doc) return null;
+    var vw = w.innerWidth;
+    var wide = [];
+    doc.querySelectorAll('body *').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.right > vw + 1 && r.width > 0) {
+        wide.push(((el.className && el.className.toString().slice(0, 40)) || el.tagName) + ':' + Math.round(r.right));
+      }
+    });
+    return {
+      innerWidth: vw,
+      docScrollWidth: doc.documentElement.scrollWidth,
+      docScrollHeight: doc.documentElement.scrollHeight,
+      overflowEls: wide.slice(0, 12),
+      overflowCount: wide.length,
+      heroShare: (function () { var b = doc.querySelector('.hero .share-btn'); if (!b) return null; var r = b.getBoundingClientRect(); return {w: Math.round(r.width), h: Math.round(r.height), top: Math.round(r.top)}; })(),
+      stagePick: (function () { var b = doc.querySelector('.stage-pick'); if (!b) return null; var r = b.getBoundingClientRect(); return {w: Math.round(r.width), h: Math.round(r.height)}; })(),
+      title: doc.title
+    };
+  };
+  window.__scrollTo = function (y) {
+    var w = document.getElementById('m').contentWindow;
+    w.scrollTo(0, y);
+    return w.scrollY;
+  };
+</script>
+</body>
+</html>
