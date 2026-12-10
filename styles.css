@@ -86,6 +86,24 @@ em{font-style:normal;color:var(--emerald)}
   color:var(--forest);
 }
 .hero-desc{margin:11px 0 0;font-size:13.5px;line-height:1.62;color:var(--muted);letter-spacing:-.01em}
+/* ---------- 링크 보내기 (히어로) ---------- */
+.hero-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.share-btn{
+  display:inline-flex;align-items:center;gap:7px;flex:none;
+  min-height:42px;padding:9px 15px;border-radius:999px;
+  border:1px solid var(--mint-line);
+  background:var(--paper);color:var(--emerald-dark);
+  font-size:13px;font-weight:750;letter-spacing:-.01em;
+  cursor:pointer;box-shadow:var(--shadow-sm);
+  transition:transform .12s ease, background .12s ease, border-color .12s ease;
+}
+.share-btn svg{width:16px;height:16px;stroke-width:1.9}
+.share-btn:active{transform:scale(.97)}
+.share-btn:focus-visible{outline:2px solid var(--emerald);outline-offset:2px}
+.hero-actions-cap{flex:1 1 170px;min-width:0;font-size:11.5px;line-height:1.55;color:var(--muted);letter-spacing:-.01em}
+@media (hover:hover){
+  .share-btn:hover{background:var(--mint);border-color:#B4D6C3}
+}
 
 /* ---------- stats ---------- */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:2px}
@@ -465,6 +483,52 @@ em{font-style:normal;color:var(--emerald)}
 @media (hover:hover){
   .channel-btn:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.3)}
 }
+/* ---------- 앱 링크 보내기 · 주소 복사 ---------- */
+.share-wide-btn{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  width:100%;min-height:46px;padding:12px 10px;border-radius:14px;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  color:#E6F0E9;font-size:13px;font-weight:700;letter-spacing:-.02em;
+  cursor:pointer;text-align:center;
+}
+.share-wide-btn svg{flex:none;width:16px;height:16px;stroke-width:1.9}
+.share-wide-btn:active{background:rgba(255,255,255,.17)}
+.share-wide-btn:focus-visible{outline:2px solid #8FC7AE;outline-offset:2px}
+@media (hover:hover){
+  .share-wide-btn:hover{background:rgba(255,255,255,.17);border-color:rgba(255,255,255,.36)}
+}
+.share-mini{
+  display:flex;align-items:center;gap:8px;min-width:0;
+  padding:7px 9px 7px 12px;border-radius:12px;
+  border:1px dashed rgba(255,255,255,.26);background:rgba(0,0,0,.14);
+  font-size:11px;color:#A9C2B6;letter-spacing:-.01em;
+}
+.share-mini-label{flex:none;font-weight:800;color:#8FC7AE}
+.share-mini-url{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10.5px;letter-spacing:0;color:#9DB6AA}
+.share-mini-btn{
+  flex:none;margin-left:auto;min-height:32px;padding:5px 11px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.13);color:#EAF3ED;
+  font-size:11.5px;font-weight:800;cursor:pointer;letter-spacing:-.01em;
+}
+.share-mini-btn:active{background:rgba(255,255,255,.22)}
+.share-mini-btn:focus-visible{outline:2px solid #8FC7AE;outline-offset:2px}
+@media (hover:hover){
+  .share-mini-btn:hover{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.42)}
+}
+/* ---------- 복사 안내 토스트 ---------- */
+.share-toast{
+  position:fixed;left:50%;bottom:calc(78px + var(--sat));
+  z-index:200;transform:translate(-50%,10px);
+  max-width:min(92vw,420px);padding:12px 16px;border-radius:12px;
+  background:var(--forest);color:#F1EFE5;border:1px solid rgba(143,199,174,.55);
+  font-size:13px;font-weight:700;line-height:1.55;text-align:center;
+  box-shadow:0 12px 30px -10px rgba(11,36,28,.55);
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .2s,transform .2s,visibility .2s;
+}
+.share-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (min-width:760px){.share-toast{bottom:24px}}
+@media print{.share-btn,.share-wide-btn,.share-mini,.share-toast,.hero-actions-cap{display:none !important}}
 .loan-kakao{
   display:flex;align-items:center;justify-content:center;gap:5px;
   margin-top:9px;font-size:12px;font-weight:700;color:var(--emerald-dark);
