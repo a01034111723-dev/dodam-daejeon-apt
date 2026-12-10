@@ -21,4 +21,14 @@
       <image:title>도담 매매 계약안심 — 계약금 보내기 전에 확인할 것</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/lease/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://a01034111723-dev.github.io/dodam-daejeon-apt/guide/lease/og.png</image:loc>
+      <image:title>도담 전월세 계약안심 — 전입신고·확정일자로 보증금 지키기</image:title>
+    </image:image>
+  </url>
 </urlset>

@@ -1,0 +1,60 @@
+{
+  "id": "/dodam-daejeon-apt/guide/lease/",
+  "name": "도담 전월세 계약안심",
+  "short_name": "도담전월세안심",
+  "description": "도담공인중개사사무소가 전세·월세 계약을 앞둔 고객님께 드리는 계약 안심 가이드. 등기부등본과 보증보험 확인부터 전입신고·확정일자, 보증금 반환까지 진행 순서와 준비물, 돈과 세금의 흐름을 쉬운 말로 안내합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#F2F9F7",
+  "theme_color": "#1A7F5D",
+  "categories": [
+    "finance",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "계약 진행 흐름",
+      "short_name": "진행 흐름",
+      "url": "./#flow"
+    },
+    {
+      "name": "준비물 체크리스트",
+      "short_name": "준비물",
+      "url": "./#checklist"
+    },
+    {
+      "name": "돈·세금 흐름",
+      "short_name": "돈·세금",
+      "url": "./#money"
+    }
+  ]
+}
