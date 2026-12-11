@@ -610,6 +610,17 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     return L.join('\n');
   }
 
+  /* 앱(WebView) 안에서 열렸는지 — 복사는 클립보드를 믿지 않고 글을 보여 준다 */
+  function inApp() {
+    try {
+      var ua = navigator.userAgent || '';
+      if (/;\s*wv[;)]/i.test(ua)) return true;
+      if (window.ReactNativeWebView) return true;
+      if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.pickle) return true;
+      return false;
+    } catch (e) { return false; }
+  }
+
   /* ── 금액/날짜 표기 helper ─────────────────────────────── */
   function fmtDateInput(v) { return parseISO(v) ? v : ''; }
 
@@ -621,7 +632,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     dday: dday, ddayText: ddayText, relToBalance: relToBalance, relToContract: relToContract, relChip: relChip,
     cxText: cxText, guestName: guestName, typeLabel: typeLabel,
     expand: expand, b64urlEncode: b64urlEncode, b64urlDecode: b64urlDecode, decode: decode,
-    summary: summary, fmtDateInput: fmtDateInput
+    summary: summary, fmtDateInput: fmtDateInput, inApp: inApp
   };
 })(window);
 
@@ -988,7 +999,7 @@ function legacyCopy(t){
 }
 function openCopySheet(t){ $('copyArea').value = t; $('copySheet').classList.add('on'); }
 function copyText(t, msg){
-  if(navigator.clipboard && window.isSecureContext){
+  if(!DS.inApp() && navigator.clipboard && window.isSecureContext){
     navigator.clipboard.writeText(t).then(function(){ toast(msg); }).catch(function(){ openCopySheet(t); });
     return;
   }
