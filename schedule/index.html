@@ -907,10 +907,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
   }
 
   function filename(pub) {
-    var nm = (pub.n || '손님').replace(/[\\/:*?"<>|\s]/g, '');
-    var d = g.DS.parseISO(pub.bd);
-    var tail = d ? '_' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') : '';
-    return '도담부동산_잔금일정표' + tail + '.png';
+    return '도담부동산_잔금일정표.png';
   }
 
   g.DSPng = { render: render, filename: filename, FONT: font };
