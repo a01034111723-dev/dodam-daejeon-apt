@@ -528,7 +528,11 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     if (c.dong) n += ' ' + c.dong;
     return n;
   }
-  function guestName(c) { return c.name ? c.name + '님' : '손님'; }
+  function guestName(c) {
+    var n = String((c && c.name) || '').trim();
+    if (!n) return '손님';
+    return /님$/.test(n) ? n : n + '님';
+  }
   function typeLabel(t) { return (TYPES[t] || TYPES.maemae).label; }
 
   /* ── 손님 링크 (base64url, 패딩 없음) ───────────────────
@@ -616,7 +620,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
   function summary(pub, link) {
     var L = [];
     L.push('[도담부동산] 잔금 일정표');
-    L.push((pub.n ? pub.n + '님' : '손님') + ' · ' + cxText({ complex: pub.cx, dong: pub.d }) + ' · ' + typeLabel(pub.t));
+    L.push(guestName(pub) + ' · ' + cxText({ complex: pub.cx, dong: pub.d }) + ' · ' + typeLabel(pub.t));
     var head = '계약 ' + (fmtFull(pub.cd) || '-');
     if (pub.bd) head += ' → 잔금 ' + fmtFull(pub.bd);
     L.push(head);
@@ -747,7 +751,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     c.font = font(800, 42); c.fillStyle = '#FFF9EA';
     c.fillText('잔금 일정표', PAD, 130);
     c.font = font(500, 18); c.fillStyle = '#C9D2C4';
-    var sub = (pub.n ? pub.n + '님' : '손님') + '  ·  ' + (pub.cx || '') + (pub.d ? ' ' + pub.d : '') + '  ·  ' + g.DS.typeLabel(pub.t);
+    var sub = g.DS.guestName(pub) + '  ·  ' + (pub.cx || '') + (pub.d ? ' ' + pub.d : '') + '  ·  ' + g.DS.typeLabel(pub.t);
     c.fillText(sub.length > 40 ? sub.slice(0, 40) + '…' : sub, PAD, 168);
     c.font = font(500, 15); c.fillStyle = 'rgba(201,210,196,.8)';
     c.fillText('계약 ' + (g.DS.fmtMDW(pub.cd) || '-') + '   →   잔금 ' + (g.DS.fmtMDW(pub.bd) || '-'), PAD, 198);
@@ -944,9 +948,8 @@ function saveTicks(stepKey, arr){
 
 /* ── 화면 채우기 ── */
 var d = DS.dday(pub.bd);
-$('gName').textContent = pub.n ? pub.n + '님' : '손님';
-$('gSub').textContent = (pub.cx || '') + (pub.d ? ' ' + pub.d : '') + ' · ' + DS.TYPES[pub.t == null ? 'maemae' : pub.t].label;
-if(!pub.n) $('gName').textContent = '잔금 일정표';
+$('gName').textContent = pub.n ? DS.guestName(pub) : '잔금 일정표';
+$('gSub').textContent = DS.typeLabel(pub.t) + ' · ' + (DS.TYPES[pub.t] || DS.TYPES.maemae).tag;
 $('hCx').textContent = (pub.cx || '단지 미정') + (pub.d ? ' ' + pub.d : '');
 $('hType').textContent = DS.typeLabel(pub.t) + ' · ' + (DS.TYPES[pub.t] || DS.TYPES.maemae).tag;
 $('hDates').innerHTML = '계약 <b>' + (DS.fmtMDW(pub.cd) || '—') + '</b>　→　잔금 <b>' + (DS.fmtMDW(pub.bd) || '—') + '</b>';
