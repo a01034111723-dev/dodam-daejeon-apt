@@ -281,9 +281,10 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
 <script>
 /* ══════════════════════════════════════════════════════════════
    도담부동산 · 잔금 알림장 — 공통 엔진
-   유형별 일정표·준비 서류 템플릿, 날짜 계산, 손님 링크 인코딩,
-   카톡 요약 문구. 소장님 앱(page.html)과 손님 페이지(guest.html)가
-   같은 파일을 쓰기 때문에 두 화면의 내용이 어긋나지 않는다.
+   유형별 일정표·준비 서류 템플릿, 날짜 계산, 손님 링크 해석(expand),
+   카톡 요약 문구. 소장님 앱과 손님 페이지가 같은 파일을 쓰기 때문에
+   두 화면의 내용이 어긋나지 않는다. 소장님 쪽에서만 쓰는 생성·링크
+   만들기는 engine-admin.js 에 따로 둔다(손님 페이지에는 넣지 않는다).
    ══════════════════════════════════════════════════════════════ */
 (function (g) {
   'use strict';
@@ -545,33 +546,6 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     (TEMPLATES[type] || TEMPLATES.maemae).forEach(function (t) { m[t.key] = t; });
     return m;
   }
-  function publicOf(c) {
-    var tpl = templateMap(c.type);
-    return {
-      v: 1,
-      n: c.name || '',
-      t: c.type || 'maemae',
-      cx: c.complex || '',
-      d: c.dong || '',
-      cd: c.contractDate || '',
-      md: c.midDate || '',
-      bd: c.balanceDate || '',
-      nt: c.notice || '',
-      st: (c.steps || []).map(function (s) {
-        var t = tpl[s.key], o = { k: s.key, d: s.date || '' };
-        var items = (s.items || []).map(function (i) { return typeof i === 'string' ? i : i.t; });
-        if (!t) {
-          o.x = 1; o.t = s.title || ''; o.no = s.note || ''; o.r = s.rel || ''; o.it = items;
-        } else {
-          if ((s.title || '') !== t.title) o.t = s.title || '';
-          if (items.join('\u0001') !== t.items.join('\u0001')) o.it = items;
-          if (s.rel && s.rel !== t.rel) o.r = s.rel;
-        }
-        return o;
-      })
-    };
-  }
-
   /* 손님 페이지·이미지에서 쓰는 완전한 모양으로 되살린다 */
   function expand(p) {
     if (!p || !p.st) return p;
@@ -604,7 +578,6 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     return new TextDecoder('utf-8').decode(bytes);
   }
-  function encode(c) { return b64urlEncode(JSON.stringify(publicOf(c))); }
   function decode(s) {
     try {
       var o = JSON.parse(b64urlDecode(s));
@@ -612,9 +585,6 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
       return o;
     } catch (e) { return null; }
   }
-
-  var LINK_BASE = 'https://a01034111723-dev.github.io/dodam-daejeon-apt/schedule/';
-  function linkFor(c) { return LINK_BASE + '?s=' + encode(c); }
 
   /* ── 카톡 요약 ─────────────────────────────────────────── */
   function summary(pub, link) {
@@ -640,45 +610,18 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     return L.join('\n');
   }
 
-  /* ── 새 계약 기본값 ────────────────────────────────────── */
-  function newContract(type) {
-    var t = TYPES[type] ? type : 'bunyang';
-    var c = {
-      id: 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-      type: t, name: '', complex: COMPLEXES[0], dong: '',
-      contractDate: todayISO(), midDate: '', balanceDate: addDays(todayISO(), 90),
-      memo: '', notice: '', createdAt: new Date().toISOString(), updatedAt: new Date().toISOString()
-    };
-    c.steps = buildSteps(c.type, c, null);
-    return c;
-  }
-
-  /* 첫 화면에 미리 채워 두는 예시 (리버파크 1단지 분양권 명의변경) */
-  function exampleContract() {
-    var c = {
-      id: 'example1', type: 'bunyang', name: '예시 손님', complex: '리버파크 1단지', dong: '104동',
-      contractDate: '2026-12-05', midDate: '2027-01-15', balanceDate: '2027-08-20',
-      memo: '중도금 6회차 승계 · 이자 매수인 부담 확인. 취득세 감면 여부 확인 필요.',
-      notice: '잔금일 전날 준비 서류를 다시 한 번 안내드리겠습니다. 궁금한 점은 언제든 연락 주세요.',
-      createdAt: '2026-12-05T10:00:00.000Z', updatedAt: '2026-12-05T10:00:00.000Z'
-    };
-    c.steps = buildSteps(c.type, c, null);
-    return c;
-  }
-
   /* ── 금액/날짜 표기 helper ─────────────────────────────── */
   function fmtDateInput(v) { return parseISO(v) ? v : ''; }
 
   g.DS = {
     WEEK: WEEK, TYPES: TYPES, TYPE_ORDER: TYPE_ORDER, TEMPLATES: TEMPLATES, COMPLEXES: COMPLEXES,
-    LINK_BASE: LINK_BASE,
     parseISO: parseISO, isoOf: isoOf, todayISO: todayISO, addDays: addDays, dayDiff: dayDiff,
     fmtMD: fmtMD, fmtMDW: fmtMDW, fmtFull: fmtFull,
     stepDate: stepDate, buildSteps: buildSteps, sortSteps: sortSteps,
     dday: dday, ddayText: ddayText, relToBalance: relToBalance, relToContract: relToContract, relChip: relChip,
     cxText: cxText, guestName: guestName, typeLabel: typeLabel,
-    publicOf: publicOf, expand: expand, encode: encode, decode: decode, linkFor: linkFor, summary: summary,
-    newContract: newContract, exampleContract: exampleContract, fmtDateInput: fmtDateInput
+    expand: expand, b64urlEncode: b64urlEncode, b64urlDecode: b64urlDecode, decode: decode,
+    summary: summary, fmtDateInput: fmtDateInput
   };
 })(window);
 
