@@ -529,7 +529,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     return n;
   }
   function guestName(c) {
-    var n = String((c && c.name) || '').trim();
+    var n = String((c && (c.name || c.n)) || '').trim();
     if (!n) return '손님';
     return /님$/.test(n) ? n : n + '님';
   }
