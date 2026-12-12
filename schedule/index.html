@@ -132,6 +132,24 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
 .tips li{font-size:12px;color:var(--ink-2);line-height:1.6}
 .tips .fine{font-size:10.5px;color:var(--muted);margin-top:9px;line-height:1.55}
 
+/* ── 중개수수료 계좌 ── */
+.acct{position:relative;background:var(--paper);border:1px solid var(--gold-soft);border-radius:16px;
+  padding:15px 15px 14px 18px;box-shadow:0 2px 6px rgba(15,46,36,.05),0 18px 36px -30px rgba(15,46,36,.5)}
+.acct:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,var(--gold-lt),var(--gold))}
+.acct h2{font-size:13px;font-weight:800;color:var(--forest);letter-spacing:-.01em}
+.acct .bank{font-size:11.5px;font-weight:700;color:var(--gold);margin-top:7px;letter-spacing:.02em}
+.acct .no{display:flex;align-items:center;gap:9px;margin-top:2px;flex-wrap:wrap}
+.acct .no b{font-size:21px;font-weight:800;color:var(--ink);letter-spacing:.01em;
+  font-variant-numeric:tabular-nums;line-height:1.25;white-space:nowrap}
+.acct .cp{flex:0 0 auto;border:1px solid var(--gold);border-radius:10px;padding:8px 12px;font-size:11.5px;font-weight:800;
+  color:var(--gold);background:var(--gold-wash);white-space:nowrap}
+.acct .cp:active{background:var(--gold-soft)}
+.acct .owner{font-size:12px;color:var(--ink-2);margin-top:5px}
+.acct .owner b{font-weight:800}
+.acct .fine{font-size:10.5px;color:var(--muted);margin-top:9px;line-height:1.55;
+  border-top:1px dashed var(--line-soft);padding-top:8px}
+
 /* ── 연락처 ── */
 .contact{background:var(--forest);color:#F7F2E5;border-radius:16px;padding:16px 15px 15px;position:relative;overflow:hidden}
 .contact:before{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;
@@ -227,6 +245,14 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
 
     <div class="sec-h"><h2>날짜별 준비</h2><span>항목을 누르면 체크됩니다</span></div>
     <ol class="tl" id="tl"></ol>
+
+    <section class="acct" id="acctBox">
+      <h2>중개수수료 입금 계좌</h2>
+      <div class="bank">신한은행</div>
+      <div class="no"><b id="acctNo">110-305-724798</b><button class="cp" id="btnAcct" type="button">계좌번호 복사</button></div>
+      <div class="owner">예금주 <b>남미애</b> · 도담공인중개사사무소</div>
+      <p class="fine">중개수수료는 도담부동산에서 안내드린 금액으로 입금해 주세요. 금액·시기는 계약 내용에 맞춰 다시 안내드립니다.</p>
+    </section>
 
     <section class="tips">
       <h2>꼭 기억해 주세요</h2>
@@ -641,6 +667,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     L.push('');
     L.push('일정표 보기 (준비 항목 체크)');
     if (link) L.push(link);
+    L.push('중개수수료 입금 계좌: 신한 110-305-724798 (남미애)');
     L.push('문의 도담부동산 010-3411-1723');
     return L.join('\n');
   }
@@ -872,7 +899,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
 
     /* ── 꼬리 (연락처) ── */
     y += 18;
-    var fh = 156, fy = y;
+    var fh = 188, fy = y;
     c.fillStyle = FOREST; c.fillRect(0, fy, W, fh);
     c.fillStyle = GOLD2; c.fillRect(0, fy, W, 3);
     c.font = font(800, 24); c.fillStyle = '#FFF9EA';
@@ -886,6 +913,12 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     c.font = font(500, 12); c.fillStyle = 'rgba(201,210,196,.6)';
     c.fillText('일정은 사정에 따라 달라질 수 있습니다', W - PAD, fy + 132);
     c.textAlign = 'left';
+    /* 중개수수료 입금 계좌 — 손님이 이미지에서 그대로 보고 입금할 수 있게 */
+    c.font = font(700, 17); c.fillStyle = GOLD2;
+    c.fillText('중개수수료 입금 계좌', PAD, fy + 164);
+    var lbW = c.measureText('중개수수료 입금 계좌').width;
+    c.font = font(600, 17); c.fillStyle = '#FFF9EA';
+    c.fillText('신한 110-305-724798 (남미애)', PAD + lbW + 16, fy + 164);
     y = fy + fh;
 
     /* 잘라내기 */
@@ -1043,6 +1076,9 @@ function copyText(t, msg){
 }
 $('btnSum').addEventListener('click', function(){
   copyText(DS.summary(pub, location.href), '일정 요약을 복사했어요.');
+});
+$('btnAcct').addEventListener('click', function(){
+  copyText('110-305-724798', '계좌번호를 복사했어요.');
 });
 $('btnImg').addEventListener('click', function(){
   var cv = PNG.render(pub, { ticks: currentTicks() });
