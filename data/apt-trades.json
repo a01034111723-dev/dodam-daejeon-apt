@@ -1114,7 +1114,7 @@
 "date": "2026-12-07",
 "amount": 27300,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
