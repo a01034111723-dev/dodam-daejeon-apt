@@ -359,6 +359,23 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
   var TYPE_ORDER = ['bunyang', 'maemae', 'lease'];
 
   /* ── 유형별 일정 템플릿 (anchor: c=계약일, m=중도금일, b=잔금일) ── */
+  /* 2026-12-12 미애 님 지시: 실거래 신고필증은 잔금일에 법무사에게 전달한다.
+     이미 저장된 계약·이미 보낸 손님 링크에도 같은 문구가 보이도록 옛 문구를 옮긴다. */
+  var LEGACY_ITEMS = {
+    '신고필증 받아 두기': '신고필증 받아 보관하기 (잔금일 법무사 전달용)',
+    '소유권이전등기 접수 (법무사)': '소유권이전등기 접수 (법무사 · 실거래 신고필증 전달)',
+    '매수인 서류 (인감증명서·신분증)': '매수인 서류 (인감증명서·신분증·실거래 신고필증)',
+    '전입신고': '전입신고 (실거주 입주 시 14일 이내)',
+    '전입신고 (정부24·주민센터)': '전입신고 (실제 입주 후 14일 이내·정부24·주민센터)'
+  };
+  var LEGACY_BY_TYPE = {
+    maemae: { '열쇠·시설물 인수': '열쇠·시설물 인수 (전입신고는 실제 입주 후 14일 이내)' }
+  };
+  function fixItemText(t, type) {
+    if (Object.prototype.hasOwnProperty.call(LEGACY_ITEMS, t)) return LEGACY_ITEMS[t];
+    var m = LEGACY_BY_TYPE[type];
+    return (m && Object.prototype.hasOwnProperty.call(m, t)) ? m[t] : t;
+  }
   var TEMPLATES = {
     bunyang: [
       {
@@ -404,7 +421,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
       {
         key: 'balance', title: '잔금·소유권 이전', anchor: 'b', rel: '잔금일',
         note: '잔금 당일 처리할 일',
-        items: ['잔금 납부 (지정 계좌)', '취득세 신고·납부 (60일 이내)', '소유권이전등기 접수 (법무사 · 실거래 신고필증 전달)', '관리비 정산·열쇠·시설물 인수', '전입신고']
+        items: ['잔금 납부 (지정 계좌)', '취득세 신고·납부 (60일 이내)', '소유권이전등기 접수 (법무사 · 실거래 신고필증 전달)', '관리비 정산·열쇠·시설물 인수', '전입신고 (실거주 입주 시 14일 이내)']
       }
     ],
     maemae: [
@@ -431,12 +448,12 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
       {
         key: 'balance', title: '잔금일', anchor: 'b', rel: '잔금일',
         note: '관리비·공과금 정산, 열쇠 인수',
-        items: ['잔금 지급·영수증 받기', '관리비·공과금 정산', '소유권이전등기 접수 (법무사 · 실거래 신고필증 전달)', '열쇠·시설물 인수', '잔금 완료 확인서 작성']
+        items: ['잔금 지급·영수증 받기', '관리비·공과금 정산', '소유권이전등기 접수 (법무사 · 실거래 신고필증 전달)', '열쇠·시설물 인수 (전입신고는 실제 입주 후 14일 이내)', '잔금 완료 확인서 작성']
       },
       {
         key: 'after', title: '전입신고·마무리', anchor: 'b+1', rel: '잔금 +1일',
         note: '잔금 다음 날',
-        items: ['전입신고 (정부24·주민센터)', '취득세 납부 (60일 이내)', '공과금·화재보험 명의변경', '등기필증·계약서 보관']
+        items: ['전입신고 (실제 입주 후 14일 이내·정부24·주민센터)', '취득세 납부 (60일 이내)', '공과금·화재보험 명의변경', '등기필증·계약서 보관']
       }
     ],
     lease: [
@@ -530,7 +547,8 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
             if (prevItems[j] && prevItems[j].t === text) { pi = prevItems[j]; break; }
           }
         }
-        return { t: keep && pi && pi.t ? pi.t : text, done: !!(pi && pi.done) };
+        var txt = keep && pi && pi.t ? pi.t : text;
+        return { t: fixItemText(txt, type), done: !!(pi && pi.done) };
       });
       return {
         key: t.key,
@@ -620,7 +638,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
           t: s.t !== undefined ? s.t : (t ? t.title : ''),
           no: s.no !== undefined ? s.no : (t ? t.note : ''),
           r: s.r !== undefined ? s.r : (t ? t.rel : ''),
-          it: s.it !== undefined ? s.it : (t ? t.items.slice() : []),
+          it: (s.it !== undefined ? s.it : (t ? t.items.slice() : [])).map(function (x) { return fixItemText(x, p.t); }),
           x: s.x || 0
         };
       })
@@ -694,6 +712,7 @@ main{position:relative;z-index:1;max-width:620px;margin:-14px auto 0;padding:0 1
     dday: dday, ddayText: ddayText, relToBalance: relToBalance, relToContract: relToContract, relChip: relChip,
     cxText: cxText, guestName: guestName, typeLabel: typeLabel, midOff: midOff,
     expand: expand, b64urlEncode: b64urlEncode, b64urlDecode: b64urlDecode, decode: decode,
+    fixItemText: fixItemText, LEGACY_ITEMS: LEGACY_ITEMS, LEGACY_BY_TYPE: LEGACY_BY_TYPE,
     summary: summary, fmtDateInput: fmtDateInput, inApp: inApp
   };
 })(window);
