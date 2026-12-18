@@ -1,5 +1,41 @@
 [
 {
+"gu": "동구",
+"dong": "성남동",
+"name": "대전 성남 우미린 뉴시티",
+"area": 59.95,
+"floor": "12",
+"date": "2026-12-18",
+"amount": 39910,
+"deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "중구",
+"dong": "대흥동",
+"name": "대전 르에브 스위첸 2단지",
+"area": 84.85,
+"floor": "7",
+"date": "2026-12-17",
+"amount": 60250,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "가장동",
+"name": "힐스테이트 가장더퍼스트",
+"area": 70.86,
+"floor": "33",
+"date": "2026-12-17",
+"amount": 55716,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "중구",
 "dong": "문화동",
 "name": "e편한세상 서대전역 센트로",
@@ -12,6 +48,18 @@
 "kind": "분양권"
 },
 {
+"gu": "유성구",
+"dong": "용계동",
+"name": "도안자이 센텀리체 1단지",
+"area": 99.0,
+"floor": "19",
+"date": "2026-12-16",
+"amount": 100775,
+"deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "중구",
 "dong": "문화동",
 "name": "문화자이SKVIEW",
@@ -20,6 +68,18 @@
 "date": "2026-12-15",
 "amount": 54820,
 "deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "학하동",
+"name": "힐스테이트 도안리버파크 2단지",
+"area": 101.98,
+"floor": "26",
+"date": "2026-12-15",
+"amount": 100268,
+"deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
 },
@@ -48,6 +108,18 @@
 "kind": "분양권"
 },
 {
+"gu": "서구",
+"dong": "가장동",
+"name": "힐스테이트 가장더퍼스트",
+"area": 59.76,
+"floor": "21",
+"date": "2026-12-14",
+"amount": 45978,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "중구",
 "dong": "선화동",
 "name": "힐스테이트 선화 더와이즈",
@@ -67,6 +139,18 @@
 "floor": "24",
 "date": "2026-12-13",
 "amount": 40460,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "중구",
+"dong": "대흥동",
+"name": "대전 르에브 스위첸 1단지",
+"area": 60.0,
+"floor": "15",
+"date": "2026-12-12",
+"amount": 44490,
 "deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
@@ -212,6 +296,18 @@
 "date": "2026-12-09",
 "amount": 39910,
 "deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "동구",
+"dong": "삼성동",
+"name": "e편한세상대전역센텀비스타",
+"area": 84.81,
+"floor": "4",
+"date": "2026-12-09",
+"amount": 39900,
+"deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
 },
@@ -1112,7 +1208,7 @@
 "date": "2026-11-23",
 "amount": 73197,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -1124,7 +1220,7 @@
 "date": "2026-11-23",
 "amount": 73197,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -1520,7 +1616,7 @@
 "date": "2026-11-18",
 "amount": 63320,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -1532,7 +1628,7 @@
 "date": "2026-11-18",
 "amount": 63320,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
