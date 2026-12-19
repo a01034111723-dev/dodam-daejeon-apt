@@ -1218,7 +1218,7 @@
 "date": "2026-12-13",
 "amount": 48000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -1347,19 +1347,6 @@
 "built": "2003",
 "date": "2026-12-12",
 "amount": 32900,
-"deal": "중개거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "중구",
-"dong": "유천동",
-"name": "마일드빌",
-"area": 84.77,
-"floor": "5",
-"built": "2019",
-"date": "2026-12-12",
-"amount": 23300,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
