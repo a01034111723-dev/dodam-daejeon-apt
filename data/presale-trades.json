@@ -4,6 +4,42 @@
 "dong": "성남동",
 "name": "대전 성남 우미린 뉴시티",
 "area": 59.95,
+"floor": "14",
+"date": "2026-12-20",
+"amount": 39600,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "가장동",
+"name": "힐스테이트 가장더퍼스트",
+"area": 70.86,
+"floor": "11",
+"date": "2026-12-19",
+"amount": 53641,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "용계동",
+"name": "도안자이 센텀리체 2단지",
+"area": 134.56,
+"floor": "36",
+"date": "2026-12-18",
+"amount": 221980,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "동구",
+"dong": "성남동",
+"name": "대전 성남 우미린 뉴시티",
+"area": 59.95,
 "floor": "12",
 "date": "2026-12-18",
 "amount": 39910,
@@ -19,6 +55,18 @@
 "floor": "7",
 "date": "2026-12-17",
 "amount": 60250,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "용계동",
+"name": "도안우미린트리쉐이드",
+"area": 84.71,
+"floor": "34",
+"date": "2026-12-17",
+"amount": 68000,
 "deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
@@ -470,6 +518,18 @@
 {
 "gu": "유성구",
 "dong": "용계동",
+"name": "도안자이 센텀리체 1단지",
+"area": 84.96,
+"floor": "25",
+"date": "2026-12-07",
+"amount": 79660,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "용계동",
 "name": "도안우미린트리쉐이드",
 "area": 84.96,
 "floor": "28",
@@ -813,6 +873,30 @@
 "amount": 39180,
 "deal": "중개거래",
 "canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "괴정동",
+"name": "둔산 엘리프 더센트럴",
+"area": 84.95,
+"floor": "15",
+"date": "2026-11-29",
+"amount": 66465,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "괴정동",
+"name": "둔산 엘리프 더센트럴",
+"area": 84.95,
+"floor": "15",
+"date": "2026-11-29",
+"amount": 66465,
+"deal": "중개거래",
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -1208,7 +1292,7 @@
 "date": "2026-11-23",
 "amount": 73197,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -1220,7 +1304,7 @@
 "date": "2026-11-23",
 "amount": 73197,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -1954,6 +2038,18 @@
 "deal": "중개거래",
 "canceled": false,
 "kind": "입주권"
+},
+{
+"gu": "유성구",
+"dong": "학하동",
+"name": "힐스테이트 도안리버파크 2단지",
+"area": 84.99,
+"floor": "2",
+"date": "2026-11-13",
+"amount": 65837,
+"deal": "직거래",
+"canceled": false,
+"kind": "분양권"
 },
 {
 "gu": "유성구",
