@@ -1,5 +1,148 @@
 [
 {
+"gu": "유성구",
+"dong": "송강동",
+"name": "청솔태영",
+"area": 59.29,
+"floor": "9",
+"built": "1995",
+"date": "2026-12-22",
+"amount": 15000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "지족동",
+"name": "열매마을5단지(운암)",
+"area": 101.58,
+"floor": "6",
+"built": "2001",
+"date": "2026-12-22",
+"amount": 56000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "노은동",
+"name": "베르디아망",
+"area": 81.87,
+"floor": "11",
+"built": "2003",
+"date": "2026-12-22",
+"amount": 22000,
+"deal": "직거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "봉명동",
+"name": "라온팰리스",
+"area": 29.64,
+"floor": "5",
+"built": "2019",
+"date": "2026-12-22",
+"amount": 11000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "복수동",
+"name": "오량마을마루미(그린채)",
+"area": 84.96,
+"floor": "6",
+"built": "2006",
+"date": "2026-12-22",
+"amount": 31500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "수정타운",
+"area": 71.7,
+"floor": "12",
+"built": "1993",
+"date": "2026-12-22",
+"amount": 45000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "내동",
+"name": "맑은아침",
+"area": 84.89,
+"floor": "3",
+"built": "2004",
+"date": "2026-12-22",
+"amount": 35000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "둥지",
+"area": 70.55,
+"floor": "9",
+"built": "1994",
+"date": "2026-12-22",
+"amount": 52000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "관저동",
+"name": "관저더샵",
+"area": 84.88,
+"floor": "13",
+"built": "2018",
+"date": "2026-12-22",
+"amount": 52300,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
+"dong": "신탄진동",
+"name": "대전동일스위트리버스카이1단지",
+"area": 68.07,
+"floor": "15",
+"built": "2021",
+"date": "2026-12-22",
+"amount": 35500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "중구",
+"dong": "유천동",
+"name": "장미",
+"area": 48.55,
+"floor": "2",
+"built": "1982",
+"date": "2026-12-21",
+"amount": 12000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
 "gu": "중구",
 "dong": "목동",
 "name": "금호한사랑",
@@ -27,6 +170,45 @@
 },
 {
 "gu": "유성구",
+"dong": "송강동",
+"name": "한솔아파트",
+"area": 58.74,
+"floor": "9",
+"built": "1995",
+"date": "2026-12-21",
+"amount": 16000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "어은동",
+"name": "한빛",
+"area": 84.93,
+"floor": "6",
+"built": "1992",
+"date": "2026-12-21",
+"amount": 40000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "죽동",
+"name": "죽동천년나무5단지",
+"area": 59.89,
+"floor": "10",
+"built": "2016",
+"date": "2026-12-21",
+"amount": 41750,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
 "dong": "둔곡동",
 "name": "유성둔곡지구A2BL서한이다음",
 "area": 84.96,
@@ -34,6 +216,45 @@
 "built": "2022",
 "date": "2026-12-21",
 "amount": 41900,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "둔곡동",
+"name": "유성둔곡지구A1BL서한이다음",
+"area": 59.66,
+"floor": "6",
+"built": "2022",
+"date": "2026-12-21",
+"amount": 29700,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "구암동",
+"name": "우성햇살",
+"area": 84.61,
+"floor": "3",
+"built": "1993",
+"date": "2026-12-21",
+"amount": 21000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "월평동",
+"name": "월평타운",
+"area": 84.89,
+"floor": "5",
+"built": "1994",
+"date": "2026-12-21",
+"amount": 20000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -53,6 +274,32 @@
 },
 {
 "gu": "서구",
+"dong": "관저동",
+"name": "원앙마을2",
+"area": 59.47,
+"floor": "20",
+"built": "1997",
+"date": "2026-12-21",
+"amount": 18000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "수정타운",
+"area": 71.7,
+"floor": "9",
+"built": "1993",
+"date": "2026-12-21",
+"amount": 47700,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
 "dong": "내동",
 "name": "맑은아침",
 "area": 84.89,
@@ -60,6 +307,19 @@
 "built": "2004",
 "date": "2026-12-21",
 "amount": 37000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "탄방동",
+"name": "둔산자이아이파크",
+"area": 84.99,
+"floor": "34",
+"built": "2025",
+"date": "2026-12-21",
+"amount": 107000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -86,6 +346,45 @@
 "built": "1998",
 "date": "2026-12-21",
 "amount": 43500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "관저동",
+"name": "다온숲3단지",
+"area": 84.94,
+"floor": "2",
+"built": "2016",
+"date": "2026-12-21",
+"amount": 38700,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
+"dong": "신대동",
+"name": "주공",
+"area": 39.72,
+"floor": "3",
+"built": "1987",
+"date": "2026-12-21",
+"amount": 11500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
+"dong": "송촌동",
+"name": "선비마을4단지",
+"area": 73.56,
+"floor": "14",
+"built": "1999",
+"date": "2026-12-21",
+"amount": 28000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -196,6 +495,19 @@
 },
 {
 "gu": "중구",
+"dong": "문화동",
+"name": "센트럴파크3단지",
+"area": 84.99,
+"floor": "9",
+"built": "2007",
+"date": "2026-12-19",
+"amount": 54300,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "중구",
 "dong": "태평동",
 "name": "새롬",
 "area": 84.96,
@@ -203,6 +515,19 @@
 "built": "1999",
 "date": "2026-12-19",
 "amount": 21500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "중구",
+"dong": "태평동",
+"name": "삼부5",
+"area": 84.38,
+"floor": "12",
+"built": "1991",
+"date": "2026-12-19",
+"amount": 27000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -242,6 +567,19 @@
 "built": "2011",
 "date": "2026-12-19",
 "amount": 82500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "송강동",
+"name": "청솔태영",
+"area": 59.29,
+"floor": "4",
+"built": "1995",
+"date": "2026-12-19",
+"amount": 14000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -482,6 +820,19 @@
 },
 {
 "gu": "서구",
+"dong": "복수동",
+"name": "계룡",
+"area": 84.17,
+"floor": "9",
+"built": "1991",
+"date": "2026-12-19",
+"amount": 19250,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
 "dong": "만년동",
 "name": "강변",
 "area": 100.0,
@@ -534,6 +885,32 @@
 },
 {
 "gu": "대덕구",
+"dong": "송촌동",
+"name": "선비마을5단지",
+"area": 75.63,
+"floor": "12",
+"built": "1999",
+"date": "2026-12-19",
+"amount": 28500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
+"dong": "송촌동",
+"name": "선비마을3단지",
+"area": 59.82,
+"floor": "5",
+"built": "1999",
+"date": "2026-12-19",
+"amount": 26000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
 "dong": "석봉동",
 "name": "금강엑슬루타워",
 "area": 84.63,
@@ -554,6 +931,45 @@
 "built": "2020",
 "date": "2026-12-19",
 "amount": 33300,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "중구",
+"dong": "유천동",
+"name": "유등탑스빌",
+"area": 45.53,
+"floor": "3",
+"built": "2004",
+"date": "2026-12-18",
+"amount": 9000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "봉산동",
+"name": "유성대광로제비앙아파트",
+"area": 84.91,
+"floor": "3",
+"built": "2022",
+"date": "2026-12-18",
+"amount": 38000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "지족동",
+"name": "열매마을4단지(계룡,현대)",
+"area": 59.98,
+"floor": "20",
+"built": "2001",
+"date": "2026-12-18",
+"amount": 33000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -658,6 +1074,32 @@
 "built": "2016",
 "date": "2026-12-18",
 "amount": 22500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "용문동",
+"name": "나이스타운",
+"area": 15.46,
+"floor": "9",
+"built": "2012",
+"date": "2026-12-18",
+"amount": 3840,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "용문동",
+"name": "나이스타운",
+"area": 15.46,
+"floor": "9",
+"built": "2012",
+"date": "2026-12-18",
+"amount": 3840,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -775,6 +1217,19 @@
 "built": "2005",
 "date": "2026-12-17",
 "amount": 42000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "중구",
+"dong": "목동",
+"name": "올리브힐",
+"area": 84.88,
+"floor": "14",
+"built": "2011",
+"date": "2026-12-17",
+"amount": 37900,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -1002,6 +1457,32 @@
 },
 {
 "gu": "유성구",
+"dong": "관평동",
+"name": "한화꿈에그린2차",
+"area": 84.65,
+"floor": "1",
+"built": "2008",
+"date": "2026-12-16",
+"amount": 47410,
+"deal": "직거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "구암동",
+"name": "초롱마을",
+"area": 59.34,
+"floor": "12",
+"built": "1995",
+"date": "2026-12-16",
+"amount": 18000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
 "dong": "계산동",
 "name": "오투그란데리빙포레아파트",
 "area": 77.51,
@@ -1062,6 +1543,19 @@
 "date": "2026-12-16",
 "amount": 44000,
 "deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "용문동",
+"name": "한마음",
+"area": 34.94,
+"floor": "11",
+"built": "2000",
+"date": "2026-12-16",
+"amount": 6800,
+"deal": "직거래",
 "canceled": false,
 "dongNo": ""
 },
@@ -1340,6 +1834,19 @@
 },
 {
 "gu": "유성구",
+"dong": "송강동",
+"name": "송강마을2",
+"area": 49.5,
+"floor": "14",
+"built": "1994",
+"date": "2026-12-15",
+"amount": 11700,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
 "dong": "반석동",
 "name": "반석마을7단지(삼부르네상스1단지)",
 "area": 84.9,
@@ -1451,6 +1958,19 @@
 "built": "1991",
 "date": "2026-12-15",
 "amount": 20500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "정림동",
+"name": "백목련",
+"area": 49.14,
+"floor": "9",
+"built": "1992",
+"date": "2026-12-15",
+"amount": 12700,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -1808,6 +2328,19 @@
 },
 {
 "gu": "서구",
+"dong": "갈마동",
+"name": "나이스빌",
+"area": 32.68,
+"floor": "7",
+"built": "2002",
+"date": "2026-12-14",
+"amount": 5500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
 "dong": "관저동",
 "name": "관저어반힐스",
 "area": 74.99,
@@ -1815,6 +2348,19 @@
 "built": "2017",
 "date": "2026-12-14",
 "amount": 39000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "갈마동",
+"name": "경성큰마을",
+"area": 59.9,
+"floor": "2",
+"built": "1995",
+"date": "2026-12-14",
+"amount": 30300,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -1880,6 +2426,19 @@
 "built": "2006",
 "date": "2026-12-14",
 "amount": 30500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "동구",
+"dong": "가양동",
+"name": "가양시장상가",
+"area": 92.59,
+"floor": "3",
+"built": "1981",
+"date": "2026-12-14",
+"amount": 7400,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -2434,6 +2993,19 @@
 "gu": "서구",
 "dong": "월평동",
 "name": "하나로",
+"area": 59.76,
+"floor": "13",
+"built": "1993",
+"date": "2026-12-12",
+"amount": 25500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "월평동",
+"name": "하나로",
 "area": 51.03,
 "floor": "14",
 "built": "1993",
@@ -2821,6 +3393,19 @@
 "dongNo": ""
 },
 {
+"gu": "대덕구",
+"dong": "비래동",
+"name": "비래동현대아파트",
+"area": 72.82,
+"floor": "1",
+"built": "1986",
+"date": "2026-12-12",
+"amount": 16100,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
 "gu": "중구",
 "dong": "중촌동",
 "name": "하늘(주공3)",
@@ -2933,6 +3518,19 @@
 "built": "2008",
 "date": "2026-12-11",
 "amount": 132500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "전민동",
+"name": "세종",
+"area": 84.83,
+"floor": "2",
+"built": "1994",
+"date": "2026-12-11",
+"amount": 28500,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -4117,7 +4715,7 @@
 "date": "2026-12-09",
 "amount": 15000,
 "deal": "직거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -4130,7 +4728,7 @@
 "date": "2026-12-09",
 "amount": 15000,
 "deal": "직거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -4858,7 +5456,7 @@
 "date": "2026-12-07",
 "amount": 27300,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -4871,7 +5469,7 @@
 "date": "2026-12-07",
 "amount": 27300,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -5092,7 +5690,7 @@
 "date": "2026-12-06",
 "amount": 27500,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -5105,7 +5703,7 @@
 "date": "2026-12-06",
 "amount": 27500,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -5364,6 +5962,32 @@
 "built": "2004",
 "date": "2026-12-05",
 "amount": 5100,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "지족동",
+"name": "반석마을3단지(호반베르디움)",
+"area": 113.96,
+"floor": "9",
+"built": "2006",
+"date": "2026-12-05",
+"amount": 69560,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "지족동",
+"name": "반석마을2단지(계룡리슈빌)",
+"area": 97.37,
+"floor": "8",
+"built": "2005",
+"date": "2026-12-05",
+"amount": 71000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -5715,6 +6339,19 @@
 "built": "1994",
 "date": "2026-12-05",
 "amount": 39000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "국화라이프",
+"area": 114.28,
+"floor": "6",
+"built": "1992",
+"date": "2026-12-05",
+"amount": 87000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -6215,6 +6852,19 @@
 },
 {
 "gu": "서구",
+"dong": "용문동",
+"name": "둔산더샵엘리프1단지",
+"area": 84.98,
+"floor": "5",
+"built": "2025",
+"date": "2026-12-04",
+"amount": 94000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
 "dong": "도안동",
 "name": "도안18단지린풀하우스",
 "area": 84.97,
@@ -6540,6 +7190,19 @@
 },
 {
 "gu": "서구",
+"dong": "내동",
+"name": "코오롱",
+"area": 84.99,
+"floor": "14",
+"built": "1990",
+"date": "2026-12-03",
+"amount": 22500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
 "dong": "월평동",
 "name": "주공2단지(은뜰아파트)",
 "area": 41.85,
@@ -6574,6 +7237,19 @@
 "date": "2026-12-03",
 "amount": 4000,
 "deal": "직거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "갈마동",
+"name": "쌍룡",
+"area": 84.89,
+"floor": "1",
+"built": "1990",
+"date": "2026-12-03",
+"amount": 19700,
+"deal": "중개거래",
 "canceled": false,
 "dongNo": ""
 },
@@ -6631,6 +7307,19 @@
 },
 {
 "gu": "서구",
+"dong": "도안동",
+"name": "도안리슈빌",
+"area": 84.98,
+"floor": "5",
+"built": "2014",
+"date": "2026-12-03",
+"amount": 46500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
 "dong": "관저동",
 "name": "구봉마을주공8-1",
 "area": 59.47,
@@ -6651,6 +7340,19 @@
 "built": "2017",
 "date": "2026-12-03",
 "amount": 33000,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "갈마동",
+"name": "경성큰마을",
+"area": 84.94,
+"floor": "13",
+"built": "1995",
+"date": "2026-12-03",
+"amount": 42000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -8012,38 +8714,25 @@
 "dong": "신탄진동",
 "name": "골든리버",
 "area": 26.8,
-"floor": "6",
-"built": "2004",
-"date": "2026-11-30",
-"amount": 5000,
-"deal": "직거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "대덕구",
-"dong": "신탄진동",
-"name": "골든리버",
-"area": 26.8,
-"floor": "11",
-"built": "2004",
-"date": "2026-11-30",
-"amount": 5000,
-"deal": "직거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "대덕구",
-"dong": "신탄진동",
-"name": "골든리버",
-"area": 26.8,
 "floor": "11",
 "built": "2004",
 "date": "2026-11-30",
 "amount": 5000,
 "deal": "직거래",
 "canceled": true,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
+"dong": "신탄진동",
+"name": "골든리버",
+"area": 26.8,
+"floor": "11",
+"built": "2004",
+"date": "2026-11-30",
+"amount": 5000,
+"deal": "직거래",
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -8070,6 +8759,19 @@
 "amount": 5000,
 "deal": "직거래",
 "canceled": true,
+"dongNo": ""
+},
+{
+"gu": "대덕구",
+"dong": "신탄진동",
+"name": "골든리버",
+"area": 26.8,
+"floor": "6",
+"built": "2004",
+"date": "2026-11-30",
+"amount": 5000,
+"deal": "직거래",
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -8511,7 +9213,7 @@
 "date": "2026-11-28",
 "amount": 47500,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -8524,7 +9226,7 @@
 "date": "2026-11-28",
 "amount": 47500,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -9018,7 +9720,7 @@
 "date": "2026-11-28",
 "amount": 45900,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -9031,7 +9733,7 @@
 "date": "2026-11-28",
 "amount": 45900,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -9303,6 +10005,19 @@
 "built": "2012",
 "date": "2026-11-27",
 "amount": 6100,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "봉명동",
+"name": "도안신도시7단지예미지백조의호수",
+"area": 84.97,
+"floor": "10",
+"built": "2014",
+"date": "2026-11-27",
+"amount": 69000,
 "deal": "중개거래",
 "canceled": false,
 "dongNo": ""
@@ -9980,6 +10695,19 @@
 "date": "2026-11-26",
 "amount": 40000,
 "deal": "중개거래",
+"canceled": true,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "갈마동",
+"name": "경성큰마을",
+"area": 84.94,
+"floor": "7",
+"built": "1995",
+"date": "2026-11-26",
+"amount": 40000,
+"deal": "중개거래",
 "canceled": false,
 "dongNo": ""
 },
@@ -10207,6 +10935,19 @@
 {
 "gu": "유성구",
 "dong": "봉명동",
+"name": "앤터팰리스1차",
+"area": 24.49,
+"floor": "10",
+"built": "2019",
+"date": "2026-11-25",
+"amount": 9500,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "봉명동",
 "name": "스카이뷰리버",
 "area": 26.71,
 "floor": "8",
@@ -10292,7 +11033,7 @@
 "date": "2026-11-25",
 "amount": 4100,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -10305,7 +11046,7 @@
 "date": "2026-11-25",
 "amount": 4100,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -10877,7 +11618,7 @@
 "date": "2026-11-24",
 "amount": 18500,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -10890,7 +11631,7 @@
 "date": "2026-11-24",
 "amount": 18500,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -11150,6 +11891,19 @@
 "date": "2026-11-23",
 "amount": 22000,
 "deal": "직거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "용산동",
+"name": "호반써밋그랜드파크3BL",
+"area": 84.98,
+"floor": "15",
+"built": "2023",
+"date": "2026-11-23",
+"amount": 69500,
+"deal": "중개거래",
 "canceled": false,
 "dongNo": ""
 },
@@ -14829,7 +15583,7 @@
 "date": "2026-11-16",
 "amount": 59500,
 "deal": "직거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -14842,7 +15596,7 @@
 "date": "2026-11-16",
 "amount": 59500,
 "deal": "직거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -16168,7 +16922,7 @@
 "date": "2026-11-14",
 "amount": 59900,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -16181,7 +16935,7 @@
 "date": "2026-11-14",
 "amount": 59900,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -16566,7 +17320,7 @@
 "dong": "상대동",
 "name": "대전아이파크시티1단지",
 "area": 84.84,
-"floor": "20",
+"floor": "23",
 "built": "2021",
 "date": "2026-11-13",
 "amount": 77800,
@@ -16579,7 +17333,7 @@
 "dong": "상대동",
 "name": "대전아이파크시티1단지",
 "area": 84.84,
-"floor": "23",
+"floor": "20",
 "built": "2021",
 "date": "2026-11-13",
 "amount": 77800,
@@ -17572,7 +18326,7 @@
 "date": "2026-11-11",
 "amount": 30000,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -17585,7 +18339,7 @@
 "date": "2026-11-11",
 "amount": 30000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -17820,6 +18574,19 @@
 "amount": 59500,
 "deal": "중개거래",
 "canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "탄방동",
+"name": "엘아이지건영리가",
+"area": 133.58,
+"floor": "7",
+"built": "2008",
+"date": "2026-11-11",
+"amount": 59500,
+"deal": "중개거래",
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -18347,6 +19114,19 @@
 "dong": "봉명동",
 "name": "스카이뷰리버",
 "area": 26.71,
+"floor": "13",
+"built": "2016",
+"date": "2026-11-10",
+"amount": 8600,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "유성구",
+"dong": "봉명동",
+"name": "스카이뷰리버",
+"area": 26.71,
 "floor": "11",
 "built": "2016",
 "date": "2026-11-10",
@@ -18361,19 +19141,6 @@
 "name": "스카이뷰리버",
 "area": 26.71,
 "floor": "9",
-"built": "2016",
-"date": "2026-11-10",
-"amount": 8600,
-"deal": "중개거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "유성구",
-"dong": "봉명동",
-"name": "스카이뷰리버",
-"area": 26.71,
-"floor": "13",
 "built": "2016",
 "date": "2026-11-10",
 "amount": 8600,
@@ -18495,7 +19262,7 @@
 "date": "2026-11-10",
 "amount": 54500,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -18508,7 +19275,7 @@
 "date": "2026-11-10",
 "amount": 54500,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -18698,45 +19465,6 @@
 "dong": "둔산동",
 "name": "시티팰리스7차",
 "area": 19.0,
-"floor": "12",
-"built": "2017",
-"date": "2026-11-10",
-"amount": 9400,
-"deal": "중개거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "서구",
-"dong": "둔산동",
-"name": "시티팰리스7차",
-"area": 19.0,
-"floor": "12",
-"built": "2017",
-"date": "2026-11-10",
-"amount": 9400,
-"deal": "중개거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "서구",
-"dong": "둔산동",
-"name": "시티팰리스7차",
-"area": 19.0,
-"floor": "12",
-"built": "2017",
-"date": "2026-11-10",
-"amount": 9400,
-"deal": "중개거래",
-"canceled": false,
-"dongNo": ""
-},
-{
-"gu": "서구",
-"dong": "둔산동",
-"name": "시티팰리스7차",
-"area": 19.0,
 "floor": "7",
 "built": "2017",
 "date": "2026-11-10",
@@ -18764,6 +19492,45 @@
 "name": "시티팰리스7차",
 "area": 19.0,
 "floor": "7",
+"built": "2017",
+"date": "2026-11-10",
+"amount": 9400,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "시티팰리스7차",
+"area": 19.0,
+"floor": "12",
+"built": "2017",
+"date": "2026-11-10",
+"amount": 9400,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "시티팰리스7차",
+"area": 19.0,
+"floor": "12",
+"built": "2017",
+"date": "2026-11-10",
+"amount": 9400,
+"deal": "중개거래",
+"canceled": false,
+"dongNo": ""
+},
+{
+"gu": "서구",
+"dong": "둔산동",
+"name": "시티팰리스7차",
+"area": 19.0,
+"floor": "12",
 "built": "2017",
 "date": "2026-11-10",
 "amount": 9400,
@@ -19093,7 +19860,7 @@
 "date": "2026-11-09",
 "amount": 34900,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -19106,7 +19873,7 @@
 "date": "2026-11-09",
 "amount": 34900,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -19574,7 +20341,7 @@
 "date": "2026-11-08",
 "amount": 62300,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -19587,7 +20354,7 @@
 "date": "2026-11-08",
 "amount": 62300,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -20432,7 +21199,7 @@
 "date": "2026-11-07",
 "amount": 60000,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -20445,7 +21212,7 @@
 "date": "2026-11-07",
 "amount": 60000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -20687,7 +21454,7 @@
 "dong": "선화동",
 "name": "에이스퀘어",
 "area": 24.56,
-"floor": "9",
+"floor": "8",
 "built": "2022",
 "date": "2026-11-06",
 "amount": 12950,
@@ -20700,7 +21467,7 @@
 "dong": "선화동",
 "name": "에이스퀘어",
 "area": 24.56,
-"floor": "8",
+"floor": "9",
 "built": "2022",
 "date": "2026-11-06",
 "amount": 12950,
@@ -20973,7 +21740,7 @@
 "dong": "용두동",
 "name": "드림스테이",
 "area": 22.35,
-"floor": "12",
+"floor": "9",
 "built": "2019",
 "date": "2026-11-06",
 "amount": 9100,
@@ -20986,7 +21753,7 @@
 "dong": "용두동",
 "name": "드림스테이",
 "area": 22.35,
-"floor": "9",
+"floor": "12",
 "built": "2019",
 "date": "2026-11-06",
 "amount": 9100,
@@ -22356,7 +23123,7 @@
 "date": "2026-11-04",
 "amount": 31500,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -22369,7 +23136,7 @@
 "date": "2026-11-04",
 "amount": 31500,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
@@ -23591,7 +24358,7 @@
 "date": "2026-11-01",
 "amount": 58000,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "dongNo": ""
 },
 {
@@ -23604,7 +24371,7 @@
 "date": "2026-11-01",
 "amount": 58000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "dongNo": ""
 },
 {
