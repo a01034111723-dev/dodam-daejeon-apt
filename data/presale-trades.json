@@ -1,5 +1,29 @@
 [
 {
+"gu": "중구",
+"dong": "문화동",
+"name": "문화자이SKVIEW",
+"area": 84.92,
+"floor": "14",
+"date": "2026-12-23",
+"amount": 58336,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "가장동",
+"name": "힐스테이트 가장더퍼스트",
+"area": 70.86,
+"floor": "11",
+"date": "2026-12-23",
+"amount": 53572,
+"deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "유성구",
 "dong": "용계동",
 "name": "도안자이 센텀리체 1단지",
@@ -72,6 +96,18 @@
 "kind": "분양권"
 },
 {
+"gu": "유성구",
+"dong": "용계동",
+"name": "도안우미린트리쉐이드",
+"area": 84.71,
+"floor": "34",
+"date": "2026-12-19",
+"amount": 68000,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "서구",
 "dong": "가장동",
 "name": "힐스테이트 가장더퍼스트",
@@ -79,6 +115,18 @@
 "floor": "11",
 "date": "2026-12-19",
 "amount": 53641,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "관저동",
+"name": "더샵 관저아르테",
+"area": 84.45,
+"floor": "24",
+"date": "2026-12-19",
+"amount": 65460,
 "deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
@@ -128,7 +176,7 @@
 "date": "2026-12-17",
 "amount": 68000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -968,7 +1016,7 @@
 "date": "2026-11-29",
 "amount": 66465,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -980,7 +1028,7 @@
 "date": "2026-11-29",
 "amount": 66465,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
