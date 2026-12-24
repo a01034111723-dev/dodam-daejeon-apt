@@ -104,7 +104,7 @@
 "date": "2026-12-19",
 "amount": 68000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
