@@ -1,5 +1,41 @@
 [
 {
+"gu": "중구",
+"dong": "선화동",
+"name": "힐스테이트 선화 더와이즈",
+"area": 84.95,
+"floor": "41",
+"date": "2026-12-30",
+"amount": 61451,
+"deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "중구",
+"dong": "문화동",
+"name": "e편한세상 서대전역 센트로",
+"area": 73.34,
+"floor": "14",
+"date": "2026-12-30",
+"amount": 54498,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "도룡동",
+"name": "도룡자이 라피크",
+"area": 84.86,
+"floor": "24",
+"date": "2026-12-28",
+"amount": 140900,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "유성구",
 "dong": "용계동",
 "name": "도안우미린트리쉐이드",
@@ -24,6 +60,18 @@
 "kind": "분양권"
 },
 {
+"gu": "유성구",
+"dong": "용계동",
+"name": "도안우미린트리쉐이드",
+"area": 84.71,
+"floor": "20",
+"date": "2026-12-28",
+"amount": 66460,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "서구",
 "dong": "관저동",
 "name": "관저푸르지오센트럴파크1단지",
@@ -32,6 +80,18 @@
 "date": "2026-12-28",
 "amount": 59622,
 "deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "중구",
+"dong": "대흥동",
+"name": "대전 르에브 스위첸 1단지",
+"area": 60.0,
+"floor": "9",
+"date": "2026-12-28",
+"amount": 44300,
+"deal": "직거래",
 "canceled": false,
 "kind": "분양권"
 },
@@ -1964,7 +2024,7 @@
 "date": "2026-11-19",
 "amount": 60756,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -1976,7 +2036,7 @@
 "date": "2026-11-19",
 "amount": 60756,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -2024,7 +2084,7 @@
 "date": "2026-11-18",
 "amount": 63320,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -2036,7 +2096,7 @@
 "date": "2026-11-18",
 "amount": 63320,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -2102,18 +2162,6 @@
 {
 "gu": "유성구",
 "dong": "학하동",
-"name": "포레나 대전학하 1단지",
-"area": 84.0,
-"floor": "18",
-"date": "2026-11-17",
-"amount": 71354,
-"deal": "중개거래",
-"canceled": true,
-"kind": "분양권"
-},
-{
-"gu": "유성구",
-"dong": "학하동",
 "name": "힐스테이트 도안리버파크 1단지",
 "area": 84.99,
 "floor": "18",
@@ -2121,6 +2169,18 @@
 "amount": 71354,
 "deal": "중개거래",
 "canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "학하동",
+"name": "포레나 대전학하 1단지",
+"area": 84.0,
+"floor": "18",
+"date": "2026-11-17",
+"amount": 71354,
+"deal": "중개거래",
+"canceled": true,
 "kind": "분양권"
 },
 {
