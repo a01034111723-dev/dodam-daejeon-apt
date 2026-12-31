@@ -12,6 +12,18 @@
 "kind": "분양권"
 },
 {
+"gu": "서구",
+"dong": "관저동",
+"name": "관저푸르지오센트럴파크1단지",
+"area": 84.99,
+"floor": "13",
+"date": "2026-12-30",
+"amount": 57194,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "중구",
 "dong": "문화동",
 "name": "e편한세상 서대전역 센트로",
@@ -19,6 +31,18 @@
 "floor": "14",
 "date": "2026-12-30",
 "amount": 54498,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "학하동",
+"name": "힐스테이트 도안리버파크 2단지",
+"area": 84.96,
+"floor": "15",
+"date": "2026-12-29",
+"amount": 69955,
 "deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
@@ -144,6 +168,18 @@
 "kind": "분양권"
 },
 {
+"gu": "동구",
+"dong": "가오동",
+"name": "대전 롯데캐슬 더퍼스트",
+"area": 60.0,
+"floor": "4",
+"date": "2026-12-24",
+"amount": 39860,
+"deal": "중개거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
 "gu": "서구",
 "dong": "가장동",
 "name": "힐스테이트 가장더퍼스트",
@@ -188,6 +224,18 @@
 "date": "2026-12-23",
 "amount": 53572,
 "deal": "직거래",
+"canceled": false,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "도마동",
+"name": "한화포레나대전월평공원2단지",
+"area": 84.9,
+"floor": "23",
+"date": "2026-12-23",
+"amount": 47005,
+"deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
 },
@@ -296,7 +344,7 @@
 "date": "2026-12-19",
 "amount": 68000,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -308,7 +356,7 @@
 "date": "2026-12-19",
 "amount": 68000,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -568,9 +616,9 @@
 "dong": "가장동",
 "name": "힐스테이트 가장더퍼스트",
 "area": 79.83,
-"floor": "15",
+"floor": "13",
 "date": "2026-12-12",
-"amount": 59480,
+"amount": 59870,
 "deal": "중개거래",
 "canceled": false,
 "kind": "분양권"
@@ -585,6 +633,18 @@
 "amount": 59480,
 "deal": "중개거래",
 "canceled": true,
+"kind": "분양권"
+},
+{
+"gu": "서구",
+"dong": "가장동",
+"name": "힐스테이트 가장더퍼스트",
+"area": 79.83,
+"floor": "15",
+"date": "2026-12-12",
+"amount": 59480,
+"deal": "중개거래",
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -2084,7 +2144,7 @@
 "date": "2026-11-18",
 "amount": 63320,
 "deal": "중개거래",
-"canceled": true,
+"canceled": false,
 "kind": "분양권"
 },
 {
@@ -2096,7 +2156,7 @@
 "date": "2026-11-18",
 "amount": 63320,
 "deal": "중개거래",
-"canceled": false,
+"canceled": true,
 "kind": "분양권"
 },
 {
@@ -2162,18 +2222,6 @@
 {
 "gu": "유성구",
 "dong": "학하동",
-"name": "힐스테이트 도안리버파크 1단지",
-"area": 84.99,
-"floor": "18",
-"date": "2026-11-17",
-"amount": 71354,
-"deal": "중개거래",
-"canceled": false,
-"kind": "분양권"
-},
-{
-"gu": "유성구",
-"dong": "학하동",
 "name": "포레나 대전학하 1단지",
 "area": 84.0,
 "floor": "18",
@@ -2181,6 +2229,18 @@
 "amount": 71354,
 "deal": "중개거래",
 "canceled": true,
+"kind": "분양권"
+},
+{
+"gu": "유성구",
+"dong": "학하동",
+"name": "힐스테이트 도안리버파크 1단지",
+"area": 84.99,
+"floor": "18",
+"date": "2026-11-17",
+"amount": 71354,
+"deal": "중개거래",
+"canceled": false,
 "kind": "분양권"
 },
 {
